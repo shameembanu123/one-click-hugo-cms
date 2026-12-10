@@ -1,0 +1,78 @@
+# El Mapa Explica – upload pack (map videos)
+
+Sab videos ke liye: Language = Spanish · Category = Education · Audience = "No, it's not made for kids"
+
+Common tags (har video mein):
+mapas, geografía, historia, fronteras, países, datos curiosos, mapa explicado, el mapa explica, shorts
+
+---
+
+## Short 04 – Tordesillas
+
+Title:
+Una línea de 1494 decidió el idioma de Brasil
+
+Description:
+En 1494, España y Portugal se repartieron el mundo con una sola línea. Por eso hoy Brasil habla portugués y el resto de Sudamérica, español.
+
+#historia #mapas #brasil #geografia #shorts
+
+Keywords / tags:
+tratado de tordesillas, 1494, por qué brasil habla portugués, españa y portugal, historia de brasil, sudamérica, idioma de brasil
+
+Pinned comment:
+¿Sabías que Brasil habla portugués por una línea dibujada en 1494? 🌎
+
+---
+
+## Short 05 – Chile
+
+Title:
+¿Por qué Chile es tan largo y tan estrecho?
+
+Description:
+Chile mide más de 4.000 km de largo y menos de 200 de ancho. La razón: una cordillera a un lado y un océano al otro.
+
+#chile #mapas #geografia #historia #shorts
+
+Keywords / tags:
+chile, por qué chile es tan largo, forma de chile, cordillera de los andes, océano pacífico, geografía de chile, sudamérica
+
+Pinned comment:
+¿Qué otro país tiene una forma rara que quieres que expliquemos? 👇
+
+---
+
+## Short 07 – Bolivia
+
+Title:
+El país que tiene marina, pero no tiene mar
+
+Description:
+Bolivia perdió su costa en la guerra del Pacífico, en 1879. Aun así, creó una marina en 1963 y cada 23 de marzo celebra el Día del Mar.
+
+#bolivia #chile #mapas #historia #shorts
+
+Keywords / tags:
+bolivia, bolivia sin mar, armada boliviana, guerra del pacífico, día del mar, salida al mar, lago titicaca, chile y bolivia, la haya
+
+Pinned comment:
+¿Debería Bolivia volver a tener salida al mar? ¿SÍ o NO? 👇
+
+---
+
+## Short 08 – Dos Congos
+
+Title:
+Hay dos Congos, y solo los separa un río
+
+Description:
+En 1885, Europa se repartió África en Berlín. Francia se quedó con una orilla del río Congo; la otra fue propiedad privada del rey Leopoldo II de Bélgica. Por eso hoy existen dos países llamados Congo.
+
+#congo #africa #mapas #historia #shorts
+
+Keywords / tags:
+congo, dos congos, república del congo, república democrática del congo, por qué hay dos congos, kinshasa, brazzaville, conferencia de berlín, leopoldo ii, áfrica, río congo
+
+Pinned comment:
+¿Tú sabías que había dos Congos? ¿SÍ o NO? 👇

@@ -1,4 +1,4 @@
-# El Mapa Explica – upload pack (map videos)
+# Mapa en un Minuto – upload pack (map videos)
 
 Sab videos ke liye: Language = Spanish · Category = Education · Audience = "No, it's not made for kids"
 
@@ -76,3 +76,21 @@ congo, dos congos, república del congo, república democrática del congo, por 
 
 Pinned comment:
 ¿Tú sabías que había dos Congos? ¿SÍ o NO? 👇
+
+---
+
+## Short 09 – Brasil y sus vecinos
+
+Title:
+Solo 2 países de Sudamérica no tocan a Brasil
+
+Description:
+Brasil tiene frontera con diez vecinos, incluida Francia (por la Guayana Francesa). Solo dos países de Sudamérica se salvan: Chile y Ecuador. ¿Acertaste los dos?
+
+#brasil #sudamerica #mapas #geografia #shorts
+
+Keywords / tags:
+brasil, fronteras de brasil, países que no tocan brasil, vecinos de brasil, sudamérica, chile, ecuador, guayana francesa, frontera francia brasil, mapas, geografía, datos curiosos
+
+Pinned comment:
+¿Acertaste los dos? Escribe cuáles pensaste 👇

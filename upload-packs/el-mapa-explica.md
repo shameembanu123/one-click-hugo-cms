@@ -112,3 +112,39 @@ méxico, colombia, imperio mexicano, primer imperio mexicano, iturbide, centroam
 
 Pinned comment:
 ¿Cuál era tu teoría? Escríbela aquí 👇 ¿Y de qué país nos ves?
+
+---
+
+## Short 11 – Europa en México
+
+Title:
+¿Cuánta Europa cabe en México? 🇲🇽
+
+Description:
+España, Francia, Alemania, Italia y el Reino Unido juntos miden casi lo mismo que México: 1,96 millones de km². Comparación a tamaño real.
+
+#mexico #europa #mapas #geografia #shorts
+
+Keywords / tags:
+méxico, tamaño real de méxico, cuántos países caben en méxico, méxico vs europa, españa, francia, alemania, italia, reino unido, tamaño real de los países, mapas, geografía, datos curiosos
+
+Pinned comment:
+¿Qué número dijiste? 👇 El que acertó el 5, que lo diga.
+
+---
+
+## Short 12 – Dos océanos
+
+Title:
+Si tu país no toca dos océanos… desaparece 🌊
+
+Description:
+De 35 países de América, solo 9 tienen costa en el Atlántico y en el Pacífico. En Sudamérica solo queda uno: Colombia. ¿El tuyo sobrevivió?
+
+#america #colombia #mapas #geografia #shorts
+
+Keywords / tags:
+países con dos océanos, países con costa en dos océanos, colombia dos océanos, américa, sudamérica, centroamérica, méxico, océano pacífico, océano atlántico, mapas, geografía, datos curiosos, si tu país desaparece
+
+Pinned comment:
+¿Tu país sobrevivió? Escribe cuál es 👇 (y los de Chile: ¿están de acuerdo?)

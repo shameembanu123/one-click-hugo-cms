@@ -94,3 +94,21 @@ brasil, fronteras de brasil, países que no tocan brasil, vecinos de brasil, sud
 
 Pinned comment:
 ¿Acertaste los dos? Escribe cuáles pensaste 👇
+
+---
+
+## Short 10 – México y Colombia
+
+Title:
+México tuvo frontera con Colombia
+
+Description:
+En 1822, Centroamérica entera pasó a ser parte del Imperio Mexicano: de Guatemala a Costa Rica. Y Panamá era de Colombia. Durante año y medio, México y Colombia fueron vecinos.
+
+#mexico #colombia #mapas #historia #shorts
+
+Keywords / tags:
+méxico, colombia, imperio mexicano, primer imperio mexicano, iturbide, centroamérica, costa rica, panamá, gran colombia, méxico 1822, territorio de méxico, mapas, historia de méxico, datos curiosos
+
+Pinned comment:
+¿Cuál era tu teoría? Escríbela aquí 👇 ¿Y de qué país nos ves?

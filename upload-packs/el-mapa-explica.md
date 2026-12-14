@@ -166,3 +166,21 @@ Pinned comment:
 **Palabras clave:** mapa sudamérica, territorios perdidos, bolivia mar, acre, esequibo, malvinas, arica y tarapacá, panamá colombia, ecuador amazonas, historia de sudamérica, mapas animados
 
 **Comentario fijado:** ¿Qué territorio recuperaría TU país? 👇 (Sin insultos: es historia, no política.)
+
+---
+
+## Short 14 – ¿Cómo perdió México más de la mitad de su territorio?
+
+**Archivo:** short-14-es.mp4 (0:35)
+
+**Título:** ¿Cómo perdió México más de la mitad de su territorio? 🇲🇽
+
+**Descripción:**
+En solo 12 años, México perdió el 55% de su territorio: primero Texas (1836), después California, Nevada, Utah, Arizona y Nuevo México tras la guerra con Estados Unidos (1846-1848). ¿El pago? 15 millones de dólares. Y nueve días antes de firmar el tratado, en California encontraron oro.
+¿Lo sabías? Te leo en los comentarios.
+
+**Hashtags:** #mexico #historia #mapas #estadosunidos #geografia #shorts
+
+**Palabras clave:** méxico territorio perdido, tratado de guadalupe hidalgo, guerra méxico estados unidos, texas 1836, california oro 1848, historia de méxico, mapas animados, cómo perdió méxico su territorio
+
+**Comentario fijado:** ¿Qué habría pasado si México hubiera sabido lo del oro? 👇

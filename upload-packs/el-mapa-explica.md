@@ -148,3 +148,21 @@ países con dos océanos, países con costa en dos océanos, colombia dos océan
 
 Pinned comment:
 ¿Tu país sobrevivió? Escribe cuál es 👇 (y los de Chile: ¿están de acuerdo?)
+
+---
+
+## Short 13 – ¿Y si cada país de Sudamérica recuperara lo que perdió?
+
+**Archivo:** short-13-es.mp4 (0:33)
+
+**Título:** ¿Y si cada país de Sudamérica recuperara lo que perdió? 🗺️
+
+**Descripción:**
+¿Qué pasaría si cada país de Sudamérica recuperara el territorio que perdió? Colombia con Panamá, Venezuela con el Esequibo, Ecuador hasta el Amazonas, Perú con Arica y Tarapacá, Argentina con las Malvinas… y Bolivia, que perdió más de la mitad de su territorio. Es un ejercicio histórico, no una opinión política: los límites son aproximados.
+¿Qué recuperaría tu país? Te leo en los comentarios.
+
+**Hashtags:** #mapas #sudamerica #historia #bolivia #geografia #shorts
+
+**Palabras clave:** mapa sudamérica, territorios perdidos, bolivia mar, acre, esequibo, malvinas, arica y tarapacá, panamá colombia, ecuador amazonas, historia de sudamérica, mapas animados
+
+**Comentario fijado:** ¿Qué territorio recuperaría TU país? 👇 (Sin insultos: es historia, no política.)

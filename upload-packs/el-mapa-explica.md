@@ -184,3 +184,21 @@ En solo 12 años, México perdió el 55% de su territorio: primero Texas (1836),
 **Palabras clave:** méxico territorio perdido, tratado de guadalupe hidalgo, guerra méxico estados unidos, texas 1836, california oro 1848, historia de méxico, mapas animados, cómo perdió méxico su territorio
 
 **Comentario fijado:** ¿Qué habría pasado si México hubiera sabido lo del oro? 👇
+
+---
+
+## Short 15 – Si tu país es más pequeño que España… desaparece
+
+**Archivo:** short-15-es.mp4 (0:35)
+
+**Título:** Si tu país es más pequeño que España… desaparece 🇪🇸
+
+**Descripción:**
+Regla simple: si tu país es más pequeño que España (505.990 km²), desaparece del mapa. De 20 países de América Latina solo quedan 8: Chile, Venezuela, Bolivia, Colombia, Perú, México, Argentina y Brasil. Paraguay se queda cerca (406.752 km²)… y Brasil equivale a casi 17 Españas.
+¿Tu país sobrevivió? Te leo en los comentarios.
+
+**Hashtags:** #mapas #españa #latinoamerica #geografia #paises #shorts
+
+**Palabras clave:** países más grandes que españa, tamaño de españa, comparación de países, mapa américa latina, brasil vs españa, méxico vs españa, argentina tamaño, geografía, mapas animados, tu país desaparece
+
+**Comentario fijado:** ¿Tu país sobrevivió o desapareció? 👇 Escribe tu país.

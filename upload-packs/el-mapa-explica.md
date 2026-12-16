@@ -202,3 +202,21 @@ Regla simple: si tu país es más pequeño que España (505.990 km²), desaparec
 **Palabras clave:** países más grandes que españa, tamaño de españa, comparación de países, mapa américa latina, brasil vs españa, méxico vs españa, argentina tamaño, geografía, mapas animados, tu país desaparece
 
 **Comentario fijado:** ¿Tu país sobrevivió o desapareció? 👇 Escribe tu país.
+
+---
+
+## Short 16 – ¿Cuántas veces cabe tu país dentro de Brasil?
+
+**Archivo:** short-16-es.mp4 (0:35)
+
+**Título:** ¿Cuántas veces cabe tu país dentro de Brasil? 🇧🇷
+
+**Descripción:**
+Brasil mide 8,5 millones de km². ¿Cuántas veces cabe tu país dentro? El Salvador, 400 veces. Costa Rica, 166. Cuba, 77. Uruguay, 48. Ecuador, 30. Paraguay, 21. Chile, 11. Venezuela, 9. Bolivia, casi 8. Colombia, 7. Perú, 6. ¿Y los gigantes? México cabe solo 4 veces y Argentina, apenas 3.
+¿Cuántas veces cabe el tuyo? Te leo en los comentarios.
+
+**Hashtags:** #mapas #brasil #latinoamerica #geografia #paises #shorts
+
+**Palabras clave:** cuántas veces cabe en brasil, tamaño de brasil, comparación de países, brasil vs méxico, brasil vs argentina, el salvador tamaño, mapa américa latina, geografía, mapas animados, tamaño real de los países
+
+**Comentario fijado:** ¿Cuántas veces cabe TU país en Brasil? 👇 Escribe tu país y te respondo.

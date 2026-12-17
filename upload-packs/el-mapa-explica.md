@@ -220,3 +220,21 @@ Brasil mide 8,5 millones de km². ¿Cuántas veces cabe tu país dentro? El Salv
 **Palabras clave:** cuántas veces cabe en brasil, tamaño de brasil, comparación de países, brasil vs méxico, brasil vs argentina, el salvador tamaño, mapa américa latina, geografía, mapas animados, tamaño real de los países
 
 **Comentario fijado:** ¿Cuántas veces cabe TU país en Brasil? 👇 Escribe tu país y te respondo.
+
+---
+
+## Short 17 – Si tu país no llega a 50 millones… desaparece
+
+**Archivo:** short-17-es.mp4 (0:36)
+
+**Título:** Si tu país no llega a 50 millones de habitantes… desaparece 👥
+
+**Descripción:**
+Regla simple: si tu país tiene menos de 50 millones de habitantes, desaparece. De 20 países de América Latina solo sobreviven 3: Brasil (213 millones), México (131) y Colombia (53), que se salva por muy poco. Argentina se queda a solo 4 millones (45,9). Datos aproximados de 2025 (ONU / DANE).
+¿Tu país sobrevivió? Te leo en los comentarios.
+
+#mapas #poblacion #latinoamerica #argentina #geografia #shorts
+
+**Palabras clave:** población américa latina, países con más habitantes, población argentina, población colombia 2025, población méxico, población brasil, mapa de población, geografía, mapas animados, tu país desaparece
+
+**Comentario fijado:** ¿Cuántos habitantes tiene TU país? 👇 Argentina, ¿llegarán algún día a 50 millones?

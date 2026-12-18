@@ -145,7 +145,7 @@ function draw(){
 function resize(){dpr=Math.min(2.5,devicePixelRatio||1);cw=innerWidth;ch=innerHeight;C.width=Math.round(cw*dpr);C.height=Math.round(ch*dpr);S=Math.min(cw/SW,ch/SH);OX=(cw-SW*S)/2;OY=(ch-SH*S)/2}
 addEventListener('resize',resize);
 let last=performance.now(),acc=0;
-function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;time+=dt;acc+=dt;while(acc>=1/120){if(state==='play')step(1/120);acc-=1/120}stepFx(dt);draw();requestAnimationFrame(loop)}
+function loop(now){const dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;time+=dt;acc+=dt;while(acc>=1/120){if(state==='play')step(1/120);acc-=1/120}stepFx(dt);draw();requestAnimationFrame(loop)}
 function toScene(e){return {x:(e.clientX-OX)/S,y:(e.clientY-OY)/S}}
 function inBtn(p){return btn&&p.x>=btn.x&&p.x<=btn.x+btn.w&&p.y>=btn.y-6&&p.y<=btn.y+btn.h+6}
 C.addEventListener('pointermove',e=>{const p=toScene(e);aim=p.x-JX});

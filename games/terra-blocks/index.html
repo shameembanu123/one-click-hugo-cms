@@ -128,7 +128,7 @@ function step(dt){
 function resize(){dpr=Math.min(2.5,devicePixelRatio||1);cw=innerWidth;ch=innerHeight;C.width=Math.round(cw*dpr);C.height=Math.round(ch*dpr);layout()}
 addEventListener('resize',resize);
 let last=performance.now();
-function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;step(dt);draw();requestAnimationFrame(loop)}
+function loop(now){const dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;step(dt);draw();requestAnimationFrame(loop)}
 function hit(b,x,y){return b&&x>=b.x&&x<=b.x+b.w&&y>=b.y-6&&y<=b.y+b.h+6}
 C.addEventListener('pointerdown',e=>{const x=e.clientX,y=e.clientY;
  if(muteBtn&&Math.hypot(x-muteBtn.x,y-muteBtn.y)<26){muted=!muted;try{localStorage.setItem('tb-mute',muted?'1':'0')}catch(_){}return}

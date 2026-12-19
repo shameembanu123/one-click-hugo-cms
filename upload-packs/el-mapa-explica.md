@@ -253,3 +253,20 @@ Si tu país nunca ganó un Mundial, desaparece del mapa. De 20 países de Latino
 **Keywords:** mundial, copa del mundo, campeones del mundo, futbol, mapas, latinoamerica, argentina, brasil, uruguay, mexico, españa campeon 2026, geografia, datos curiosos, mapa en un minuto
 
 **Pinned comment:** ¿Tu país desapareció o sobrevivió? Escribe tu país 👇
+
+---
+
+## Short 19 — Colombia reloj
+
+**Archivo:** short-19-es.mp4 (0:36)
+
+**Title:** Colombia gira como la aguja de un reloj: ¿qué países se salvan? 🇨🇴⏰
+
+**Description:**
+Clavamos a Colombia por su punta norte y la giramos como la aguja de un reloj. Si toca tu país, cae. Llega hasta Florida, roza Cozumel (México) y en Sudamérica solo se salvan 5. Y esa aguja mide 1.865 km: casi lo mismo que de Madrid a Berlín. Etiqueta a un colombiano 👇
+
+#colombia #mapas #geografia #latinoamerica #shorts
+
+**Keywords:** colombia, colombia gira como reloj, mapa de colombia, tamaño de colombia, mapas, geografia, latinoamerica, mexico, cozumel, florida, sudamerica, datos curiosos, mapa en un minuto
+
+**Pinned comment:** ¿Tu país cayó o se salvó? Escribe tu país 👇

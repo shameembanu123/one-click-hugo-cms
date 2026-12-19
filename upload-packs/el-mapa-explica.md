@@ -238,3 +238,18 @@ Regla simple: si tu país tiene menos de 50 millones de habitantes, desaparece. 
 **Palabras clave:** población américa latina, países con más habitantes, población argentina, población colombia 2025, población méxico, población brasil, mapa de población, geografía, mapas animados, tu país desaparece
 
 **Comentario fijado:** ¿Cuántos habitantes tiene TU país? 👇 Argentina, ¿llegarán algún día a 50 millones?
+
+---
+
+## Short 18 — Mundial
+
+**Title:** Si tu país nunca ganó un Mundial… desaparece ⚽🏆
+
+**Description:**
+Si tu país nunca ganó un Mundial, desaparece del mapa. De 20 países de Latinoamérica solo quedan 3. ¿El tuyo sobrevive? Etiqueta a alguien cuyo país desapareció 👇
+
+#mundial #futbol #mapas #latinoamerica #shorts
+
+**Keywords:** mundial, copa del mundo, campeones del mundo, futbol, mapas, latinoamerica, argentina, brasil, uruguay, mexico, españa campeon 2026, geografia, datos curiosos, mapa en un minuto
+
+**Pinned comment:** ¿Tu país desapareció o sobrevivió? Escribe tu país 👇

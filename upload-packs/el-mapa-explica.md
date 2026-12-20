@@ -270,3 +270,20 @@ Clavamos a Colombia por su punta norte y la giramos como la aguja de un reloj. S
 **Keywords:** colombia, colombia gira como reloj, mapa de colombia, tamaño de colombia, mapas, geografia, latinoamerica, mexico, cozumel, florida, sudamerica, datos curiosos, mapa en un minuto
 
 **Pinned comment:** ¿Tu país cayó o se salvó? Escribe tu país 👇
+
+---
+
+## Short 20 — Vecino más grande (short-20-es.mp4)
+
+**Título:** Si tu país tiene un vecino más grande… desaparece 😳 (solo quedan 4)
+
+**Descripción:**
+Regla simple: si tu país tiene un vecino con más territorio, desaparece del mapa. De 20 países de Latinoamérica solo quedan 4… y el último casi nadie lo adivina. ¿Se salvó el tuyo? 👇
+
+Datos: superficie oficial de cada país (km²). Solo cuentan fronteras terrestres.
+
+#mapas #geografia #latinoamerica #shorts #datoscuriosos
+
+**Palabras clave:** mapas, geografía, latinoamérica, países más grandes, vecino más grande, nicaragua, brasil, cuba, república dominicana, datos curiosos, mapa en un minuto
+
+**Comentario fijado:** ¿Tu país se salvó o lo borró su vecino? 👀 Escribe cuál es.

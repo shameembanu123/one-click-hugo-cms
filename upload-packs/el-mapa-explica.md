@@ -287,3 +287,20 @@ Datos: superficie oficial de cada país (km²). Solo cuentan fronteras terrestre
 **Palabras clave:** mapas, geografía, latinoamérica, países más grandes, vecino más grande, nicaragua, brasil, cuba, república dominicana, datos curiosos, mapa en un minuto
 
 **Comentario fijado:** ¿Tu país se salvó o lo borró su vecino? 👀 Escribe cuál es.
+
+---
+
+## Short 21 — ¿Cabe Centroamérica en España? (short-21-es.mp4)
+
+**Título:** ¿Cabe toda Centroamérica dentro de España? Un país se queda fuera 😳🇪🇸
+
+**Descripción:**
+Metemos los 7 países de Centroamérica dentro de España, de mayor a menor. Entran seis… y el último se queda fuera por muy poco. ¿Adivinas cuál? 👇
+
+Datos: superficie oficial de cada país (km²). España: 505 990 km². Centroamérica: 522 278 km².
+
+#mapas #geografia #centroamerica #españa #shorts
+
+**Palabras clave:** mapas, geografía, centroamérica, españa, el salvador, nicaragua, honduras, guatemala, panamá, costa rica, belice, tamaño de países, datos curiosos, mapa en un minuto
+
+**Comentario fijado:** ¿De qué país eres y entraste o te quedaste fuera? 👀

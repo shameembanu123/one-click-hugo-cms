@@ -355,3 +355,18 @@ Dato: la frontera más larga de Francia es con Brasil (unos 730 km, por la Guaya
 **Palabras clave:** mapas, geografía, brasil, fronteras de brasil, sudamérica, chile, ecuador, francia, guayana francesa, datos curiosos, mapa en un minuto
 
 **Comentario fijado:** ¿Tu país toca a Brasil o desapareció? 👀 ¿Con qué país hacemos el siguiente?
+
+---
+
+## Short 25 — Bandera con estrella (short-25-es.mp4)
+
+**Título:** ¿Tu bandera tiene una ESTRELLA? ⭐ DESAPARECE (uno esconde 10 en su escudo)
+
+**Descripción:**
+Si tu bandera tiene una estrella, tu país desaparece. Brasil cae por 27, México se salva, Costa Rica esconde 7 en su escudo… y el sol de Argentina también cuenta. En Sudamérica falta uno que esconde 10 estrellas. ¿Cuál es? Escríbelo antes de buscarlo 👇
+
+#banderas #mapas #geografia #latinoamerica #shorts
+
+**Palabras clave:** banderas, estrellas en banderas, mapas, geografía, latinoamérica, brasil 27 estrellas, méxico, costa rica escudo, argentina sol de mayo, uruguay, datos curiosos, mapa en un minuto
+
+**Comentario fijado:** ¿Qué país esconde 10 estrellas en su escudo? 👀 Sin buscar en Google.

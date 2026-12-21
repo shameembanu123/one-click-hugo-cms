@@ -304,3 +304,54 @@ Datos: superficie oficial de cada país (km²). España: 505 990 km². Centroam�
 **Palabras clave:** mapas, geografía, centroamérica, españa, el salvador, nicaragua, honduras, guatemala, panamá, costa rica, belice, tamaño de países, datos curiosos, mapa en un minuto
 
 **Comentario fijado:** ¿De qué país eres y entraste o te quedaste fuera? 👀
+
+---
+
+## Short 22 — Bandera con rojo (short-22-es.mp4)
+
+**Título:** Si tu bandera tiene ROJO, tu país desaparece 🚩 (tres hacen trampa, solo quedan 4)
+
+**Descripción:**
+Regla: si la bandera de tu país tiene rojo, desaparece del mapa. De 20 países de Latinoamérica caen 13… pero tres esconden el rojo en su escudo. Al final solo quedan 4. ¿Se salvó el tuyo? 👇
+
+Dime qué color probamos en el próximo video.
+
+#mapas #banderas #geografia #latinoamerica #shorts
+
+**Palabras clave:** banderas, mapas, geografía, latinoamérica, bandera roja, escudo, guatemala quetzal, el salvador, nicaragua, argentina, uruguay, brasil, honduras, datos curiosos, mapa en un minuto
+
+**Comentario fijado:** ¿De qué país eres? ¿Tu bandera se salvó o tenía rojo escondido? 👀
+
+---
+
+## Short 23 — Colombia derrama pintura (short-23-es.mp4)
+
+**Título:** Colombia mancha a sus vecinos: ¿quién cae antes, México o Argentina? 🎨 (gana el más lejano)
+
+**Descripción:**
+Colombia derrama pintura y en cada salto mancha a los países vecinos. ¿A quién llega primero: a México o a Argentina? Uno cae en el salto 2 y el otro en el salto 6. 👇
+
+Solo cuentan fronteras terrestres.
+
+#mapas #geografia #colombia #mexico #argentina #shorts
+
+**Palabras clave:** mapas, geografía, colombia, méxico, argentina, brasil, fronteras, países vecinos, latinoamérica, datos curiosos, mapa en un minuto
+
+**Comentario fijado:** ¿Qué país derrama la pintura en el próximo video? Escribe el tuyo 👇
+
+---
+
+## Short 24 — No toca a Brasil (short-24-es.mp4)
+
+**Título:** Si tu país NO toca a Brasil, desaparece 🇧🇷 (quedan 9… y un intruso europeo)
+
+**Descripción:**
+Regla: si tu país no tiene frontera con Brasil, desaparece. En Sudamérica solo caen dos… y aparece un intruso de Europa que nadie espera. 👇
+
+Dato: la frontera más larga de Francia es con Brasil (unos 730 km, por la Guayana Francesa).
+
+#mapas #geografia #brasil #sudamerica #francia #shorts
+
+**Palabras clave:** mapas, geografía, brasil, fronteras de brasil, sudamérica, chile, ecuador, francia, guayana francesa, datos curiosos, mapa en un minuto
+
+**Comentario fijado:** ¿Tu país toca a Brasil o desapareció? 👀 ¿Con qué país hacemos el siguiente?

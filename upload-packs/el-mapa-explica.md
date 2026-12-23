@@ -370,3 +370,20 @@ Si tu bandera tiene una estrella, tu país desaparece. Brasil cae por 27, Méxic
 **Palabras clave:** banderas, estrellas en banderas, mapas, geografía, latinoamérica, brasil 27 estrellas, méxico, costa rica escudo, argentina sol de mayo, uruguay, datos curiosos, mapa en un minuto
 
 **Comentario fijado:** ¿Qué país esconde 10 estrellas en su escudo? 👀 Sin buscar en Google.
+
+---
+
+## Short 26 — Bandera con un arma (short-26-es.mp4)
+
+**Título:** ¿Tu bandera tiene un ARMA? ⚔️ DESAPARECE (uno la esconde tras una Biblia)
+
+**Descripción:**
+Pasamos las banderas por rayos X: si la tuya tiene un arma, tu país desaparece. México se salva, Guatemala y Haití caen, Ecuador esconde un hacha… y la bandera del Estado de Bolivia lleva fusiles. Queda uno: el que esconde sus armas detrás de una Biblia. ¿Cuál es? 👇
+
+Nota: cuenta la bandera con su escudo.
+
+#banderas #mapas #geografia #latinoamerica #shorts
+
+**Palabras clave:** banderas, banderas con armas, escudos de países, mapas, geografía, latinoamérica, méxico, guatemala fusiles, haití cañones, ecuador hacha, bolivia bandera del estado, datos curiosos, mapa en un minuto
+
+**Comentario fijado:** ¿Quién esconde sus armas detrás de una Biblia? 👀 Sin buscar en Google.

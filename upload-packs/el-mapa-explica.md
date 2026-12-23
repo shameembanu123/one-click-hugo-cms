@@ -397,6 +397,8 @@ Nota: cuenta la bandera con su escudo.
 **Description:**
 Si tu bandera tiene un animal, tu país desaparece. México jura que lo suyo es un pollito, Guatemala dice que es de peluche y a Dominica la delata su propio loro. Pero alguien esconde un caballo… ¿De quién es? 🐴
 
+Nota: cuenta la bandera con su escudo.
+
 #mapas #banderas #geografia #latinoamerica #shorts
 
 **Keywords:** banderas con animales, si tu bandera tiene un animal, tu país desaparece, bandera de México águila, bandera de Guatemala quetzal, bandera de Ecuador cóndor, bandera de Dominica loro, mapas animados, geografía, banderas de Latinoamérica

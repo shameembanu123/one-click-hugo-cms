@@ -387,3 +387,18 @@ Nota: cuenta la bandera con su escudo.
 **Palabras clave:** banderas, banderas con armas, escudos de países, mapas, geografía, latinoamérica, méxico, guatemala fusiles, haití cañones, ecuador hacha, bolivia bandera del estado, datos curiosos, mapa en un minuto
 
 **Comentario fijado:** ¿Quién esconde sus armas detrás de una Biblia? 👀 Sin buscar en Google.
+
+---
+
+## Short 27 — Bandera con un animal (short-27-es.mp4)
+
+**Title:** ¿Tu bandera tiene un ANIMAL? 🦅 DESAPARECE (uno esconde un caballo)
+
+**Description:**
+Si tu bandera tiene un animal, tu país desaparece. México jura que lo suyo es un pollito, Guatemala dice que es de peluche y a Dominica la delata su propio loro. Pero alguien esconde un caballo… ¿De quién es? 🐴
+
+#mapas #banderas #geografia #latinoamerica #shorts
+
+**Keywords:** banderas con animales, si tu bandera tiene un animal, tu país desaparece, bandera de México águila, bandera de Guatemala quetzal, bandera de Ecuador cóndor, bandera de Dominica loro, mapas animados, geografía, banderas de Latinoamérica
+
+**Pinned comment:** ¿De quién es el caballo? 🐴👀 Sin buscar en Google.

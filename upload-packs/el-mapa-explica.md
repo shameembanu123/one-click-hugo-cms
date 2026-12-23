@@ -390,7 +390,7 @@ Nota: cuenta la bandera con su escudo.
 
 ---
 
-## Short 27 — Bandera con un animal (short-27-es.mp4)
+## Short 27 — Bandera con un animal (short-27-es-v2.mp4)
 
 **Title:** ¿Tu bandera tiene un ANIMAL? 🦅 DESAPARECE (uno esconde un caballo)
 

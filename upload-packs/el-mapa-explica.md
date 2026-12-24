@@ -404,3 +404,21 @@ Nota: cuenta la bandera con su escudo.
 **Keywords:** banderas con animales, si tu bandera tiene un animal, tu país desaparece, bandera de México águila, bandera de Guatemala quetzal, bandera de Ecuador cóndor, bandera de Dominica loro, mapas animados, geografía, banderas de Latinoamérica
 
 **Pinned comment:** ¿De quién es el caballo? 🐴👀 Sin buscar en Google.
+
+
+---
+
+## Short 28 — Capital con nombre religioso (short-28-es.mp4)
+
+**Título:** ¿Tu CAPITAL esconde un nombre RELIGIOSO? ⛪ DESAPARECE (casi todas lo tapan)
+
+**Descripción:**
+Si tu capital tiene nombre religioso, desaparece… aunque lo tenga escondido. México pasa el control, Quito jura que solo se llama Quito, Argentina y Uruguay se delatan, y a Bogotá le aparece su nombre de antes del 2000. Pero uno más se salva: su capital nació en 1960. ¿Quién es? 👇
+
+Nota: cuenta el nombre completo o antiguo de la capital, no solo el de hoy.
+
+#mapas #capitales #geografia #latinoamerica #shorts
+
+**Palabras clave:** capitales de Latinoamérica, si tu capital desaparece, origen del nombre de las capitales, San Francisco de Quito, Santa Fe de Bogotá, Buenos Aires origen del nombre, San Felipe y Santiago de Montevideo, México Tenochtitlan, mapas animados, geografía
+
+**Comentario fijado:** ¿Cuál es el nombre completo de tu capital? ⛪👀 ¿Y quién es el que se salva? Sin buscar en Google.

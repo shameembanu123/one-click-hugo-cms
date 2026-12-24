@@ -438,3 +438,21 @@ Faltan segundos para el Año Nuevo y alguien dejó a México sin sus 12 uvas. Tr
 **Palabras clave:** 12 uvas, año nuevo, quién se comió las uvas de México, 1 2 o 3, adivina quién fue, tradiciones de año nuevo, México, Colombia, Perú, Chile, mapas animados, misterio, humor de países, latinoamérica
 
 **Comentario fijado:** ¿1, 2 o 3? 🍇👀 Escucha bien lo que dice cada uno.
+
+
+---
+
+## Short 30 — México o Argentina, la votación (short-30-es.mp4)
+
+**Título:** ¿MÉXICO o ARGENTINA? 👑 ¿Quién MANDA en LATINOAMÉRICA? (alguien hizo TRAMPA)
+
+**Descripción:**
+México y Argentina se pelean por la corona de Latinoamérica y votan cinco países: Colombia, Uruguay, Chile, Perú y Guatemala. El problema: aparecieron seis votos. ¿Quién votó dos veces? ¿Y tú, por quién votas? 👇
+
+Votación de broma, con cariño para todos los países.
+
+#mexico #argentina #mapas #latinoamerica #shorts
+
+**Palabras clave:** México vs Argentina, quién manda en Latinoamérica, países votan, votación de países, quién hizo trampa, adivina quién fue, Colombia, Uruguay, Chile, Perú, Guatemala, mapas animados, humor de países, geografía
+
+**Comentario fijado:** Vota: 🇲🇽 o 🇦🇷 👑 ¿Y quién votó dos veces? 👀

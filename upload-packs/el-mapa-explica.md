@@ -422,3 +422,19 @@ Nota: cuenta el nombre completo o antiguo de la capital, no solo el de hoy.
 **Palabras clave:** capitales de Latinoamérica, si tu capital desaparece, origen del nombre de las capitales, San Francisco de Quito, Santa Fe de Bogotá, Buenos Aires origen del nombre, San Felipe y Santiago de Montevideo, México Tenochtitlan, mapas animados, geografía
 
 **Comentario fijado:** ¿Cuál es el nombre completo de tu capital? ⛪👀 ¿Y quién es el que se salva? Sin buscar en Google.
+
+
+---
+
+## Short 29 — Las 12 uvas de México (short-29-es.mp4)
+
+**Título:** ¿Quién se COMIÓ las 12 UVAS de MÉXICO? 🍇😱 ¿1, 2 o 3? (uno habló de más)
+
+**Descripción:**
+Faltan segundos para el Año Nuevo y alguien dejó a México sin sus 12 uvas. Tres sospechosos: Colombia con su maleta, Perú vestido de amarillo y Chile, que vende uvas. Uno habló de más… ¿Quién fue: 1, 2 o 3? 👇
+
+#añonuevo #12uvas #mapas #latinoamerica #shorts
+
+**Palabras clave:** 12 uvas, año nuevo, quién se comió las uvas de México, 1 2 o 3, adivina quién fue, tradiciones de año nuevo, México, Colombia, Perú, Chile, mapas animados, misterio, humor de países, latinoamérica
+
+**Comentario fijado:** ¿1, 2 o 3? 🍇👀 Escucha bien lo que dice cada uno.

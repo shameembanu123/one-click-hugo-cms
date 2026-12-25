@@ -473,3 +473,20 @@ Humor con cariño para todos los países.
 **Palabras clave:** impostor en Latinoamérica, encuentra el impostor, adivina quién es, banderas, banderas de países, México, Argentina, Colombia, Uruguay, Paraguay, Bolivia, detective, mapas animados, humor de países, geografía
 
 **Comentario fijado:** Atrapamos a uno… ¿quién es el otro? 🕵️👀 Mira bien el mapa.
+
+---
+
+## Short 32 — ¿De quién es el español? (short-32-es.mp4)
+
+**Título:** ESPAÑA le pide su IDIOMA a MÉXICO 😱 ¿De quién es el ESPAÑOL? (falta UNO)
+
+**Descripción:**
+España quiere que México le devuelva el idioma. México tiene 120 millones de razones para decir que no, Estados Unidos se mete en la pelea y Argentina dice que habla argentino. Pero al final se oye una voz que no está en América ni en Europa… ¿Quién es? 👇
+
+Humor con cariño para todos los países.
+
+#español #mexico #españa #mapas #shorts
+
+**Palabras clave:** de quién es el español, España vs México, idioma español, países que hablan español, dónde se habla español, cuántos hablan español, palabras del náhuatl, tomate aguacate chocolate, Estados Unidos español, Argentina, mapas animados, humor de países, geografía, adivina el país
+
+**Comentario fijado:** ¿De quién es el español: 🇪🇸 o 🇲🇽? ¿Y quién habló al final? 👀

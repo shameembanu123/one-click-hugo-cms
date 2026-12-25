@@ -456,3 +456,20 @@ Votación de broma, con cariño para todos los países.
 **Palabras clave:** México vs Argentina, quién manda en Latinoamérica, países votan, votación de países, quién hizo trampa, adivina quién fue, Colombia, Uruguay, Chile, Perú, Guatemala, mapas animados, humor de países, geografía
 
 **Comentario fijado:** Vota: 🇲🇽 o 🇦🇷 👑 ¿Y quién votó dos veces? 👀
+
+---
+
+## Short 31 — El impostor (short-31-es.mp4)
+
+**Título:** ¡Hay un IMPOSTOR en LATINOAMÉRICA! 🕵️ (eran DOS… y uno sigue ahí)
+
+**Descripción:**
+Alguien se coló en Latinoamérica con una bandera robada. El detective México interroga a Argentina, Colombia, Uruguay y Paraguay… y atrapa a uno. El problema: eran dos, y el otro sigue en el mapa. ¿Quién es? 👇
+
+Humor con cariño para todos los países.
+
+#impostor #banderas #mapas #latinoamerica #shorts
+
+**Palabras clave:** impostor en Latinoamérica, encuentra el impostor, adivina quién es, banderas, banderas de países, México, Argentina, Colombia, Uruguay, Paraguay, Bolivia, detective, mapas animados, humor de países, geografía
+
+**Comentario fijado:** Atrapamos a uno… ¿quién es el otro? 🕵️👀 Mira bien el mapa.

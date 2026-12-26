@@ -505,3 +505,20 @@ Regla: cuenta la bandera con su escudo. Humor con cariño para todos los países
 **Palabras clave:** si tu bandera tiene verde, banderas con verde, bandera de Perú con escudo, bandera de México, Perú vs Chile, pisco, banderas de Sudamérica, banderas de Latinoamérica, banderas animadas, países que hablan, adivina el país, reto de banderas, humor de países, geografía, mapas animados
 
 **Comentario fijado:** ¿Quién sigue dentro de la lavadora? 🧺👀 Y dime: ¿el escudo de Perú cuenta… o es trampa?
+
+---
+
+## Short 34 — El mar que se traga el azul (short-34-es.mp4)
+
+**Título:** ¿Tu bandera tiene AZUL? El MAR te TRAGA 🌊 (MÉXICO escondió algo)
+
+**Descripción:**
+El mar viene por su azul. Si tu bandera tiene azul, te traga. Argentina dice que lo suyo es celeste, México jura que es agua fresca… y Bolivia es la única que corre a abrazarlo. Una isla sin azul se salvó, y México ya dijo su nombre. ¿La escuchaste? 👇
+
+Regla: cuenta la bandera con su escudo. Humor con cariño para todos los países.
+
+#banderas #mapas #mexico #bolivia #shorts
+
+**Palabras clave:** si tu bandera tiene azul, banderas con azul, bandera de México escudo, celeste es azul, bandera de Argentina, Bolivia y el mar, Bolivia vs Chile, banderas de Latinoamérica, banderas animadas, países que hablan, adivina el país, reto de banderas, humor de países, geografía, mapas animados
+
+**Comentario fijado:** ¿Qué isla se salvó? 🌊👀 México ya dijo su nombre. Y dime: ¿el celeste cuenta como azul… sí o no?

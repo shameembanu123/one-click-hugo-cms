@@ -611,3 +611,23 @@ Humor con cariño para todos los países. ¡Felices Reyes! 👑👑👑
 **Etiquetas:** rosca de reyes, muñeco de la rosca, roscón de reyes, reyes magos, día de reyes, 6 de enero, quién paga los tamales, Candelaria, haba del roscón, tradiciones de reyes, México, España, Argentina, Perú, panetón, camello, países que hablan, mapas animados, reto visual, humor de países, mapa en un minuto
 
 **Comentario fijado:** 🐫 ¿A quién se le ven los piecitos? Escribe el número: 1, 2, 3 o 4 👇
+
+
+---
+
+## Short 40 — ¿Cuántos vecinos tiene España? (short-40-es.mp4)
+
+**Título:** España ESCONDE a sus vecinos 🚪🌮 [el quinto casi nadie lo sabe]
+
+**Descripción:**
+México llega con cinco tacos, uno por cada vecino de España… ¡pero España dice que solo son dos! 🌮 Entonces se abren las puertas: uno vive en un peñón con monos, otro tiene una frontera de unos 85 metros y Francia guarda un pueblo español en su casa. 😂 Falta la quinta puerta. ¿Quién vive ahí? 👇
+
+Datos: el Peñón de Vélez de la Gomera tiene una de las fronteras más cortas del mundo (unos 85 metros). Llívia es un pueblo de Girona rodeado por Francia. La isla de los Faisanes cambia de administración entre España y Francia cada seis meses.
+
+Humor con cariño para todos los países.
+
+#españa #mapas #geografia #mexico #shorts
+
+**Etiquetas:** vecinos de España, fronteras de España, cuántos países limitan con España, Gibraltar, Llívia, isla de los Faisanes, Peñón de Vélez de la Gomera, frontera más corta del mundo, España y Marruecos, España y Francia, España y Portugal, México, Perú, tacos, países que hablan, mapas animados, geografía, curiosidades de España, humor de países, mapa en un minuto
+
+**Comentario fijado:** 🚪 Cuatro puertas ya se abrieron… ¿quién vive en la número 5? 🤐👇

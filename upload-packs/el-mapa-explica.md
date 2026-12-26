@@ -539,3 +539,20 @@ Humor con cariño para todos los países.
 **Palabras clave:** cómo se dice palomitas en cada país, palomitas de maíz, pochoclo, cabritas, canchita, crispetas, cotufas, canguil, pipoca, pororó, México vs Perú, origen del maíz, palabras diferentes en español, países que hablan, mapas animados, humor de países, geografía
 
 **Comentario fijado:** ¿Cómo se llama 🍿 en TU país? Escribe tu país y tu palabra 👇 Y dime: ¿de quién es, de México 🇲🇽 o de Perú 🇵🇪?
+
+---
+
+## Short 36 — ¡Encuentra al país escondido! (short-36-es.mp4)
+
+**Título:** ¡ENCUENTRA al PAÍS ESCONDIDO! 🔍 Está en pantalla desde el segundo 0 (MÉXICO no lo vio)
+
+**Descripción:**
+México juega a las escondidas con Latinoamérica: Chile sobra por los dos lados del sofá, Brasil se hace pasar por lámpara, Perú jura que es una llama normal y Cuba… es un caimán. Encontró a cinco, pero falta uno. Le dicen «el Pulgarcito» y estuvo en pantalla desde el principio. ¿Lo viste? 👇
+
+Humor con cariño para todos los países.
+
+#mapas #mexico #peru #adivina #shorts
+
+**Palabras clave:** encuentra el país escondido, reto visual, adivina el país, escondidas de países, México, Chile, Brasil, Perú, Cuba, Argentina, mapas animados, países que hablan, humor de países, geografía divertida, Latinoamérica, reto de mapas, qué país es
+
+**Comentario fijado:** ¿En qué segundo lo viste? 👀 Escribe el segundo y qué país es 👇 (sé honesto 😂)

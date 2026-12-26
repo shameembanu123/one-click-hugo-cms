@@ -573,3 +573,21 @@ Nota: cuenta la bandera con su escudo.
 **Etiquetas:** banderas con rojo, si tu bandera tiene rojo, tu país desaparece, los toros no ven el rojo, bandera de México, bandera de España, bandera de Perú, bandera de Chile, bandera de El Salvador, mapas animados, geografía, banderas de Latinoamérica, mapa en un minuto
 
 **Comentario fijado:** 🐂 Volaron 6, pero falta 1… ¿Qué otra bandera esconde un arcoíris? 🌈👇
+
+
+---
+
+## Short 38 — El pirata que roba el amarillo (short-38-es.mp4)
+
+**Título:** ¿Tu bandera tiene AMARILLO? El PIRATA te ROBA 🏴‍☠️ (MÉXICO dijo que no tenía)
+
+**Descripción:**
+Este pirata cree que el amarillo es oro… y va por tu bandera. México jura que no tiene, pero el loro mira el pico y las patas del águila. Colombia dice que es solo una camiseta, Perú disimula hasta que se le caen las monedas del escudo, y España asegura que ese oro es suyo. 😂 Ahora el pirata quiere plata, y hay un país que la lleva en su nombre. ¿Cuál es? 👇
+
+Nota: cuenta la bandera con su escudo. Humor con cariño para todos los países.
+
+#banderas #mapas #geografia #latinoamerica #shorts
+
+**Etiquetas:** banderas con amarillo, si tu bandera tiene amarillo, pirata roba banderas, bandera de México, bandera de Colombia, bandera de Ecuador, bandera de Perú, bandera de España, bandera de Argentina, escudo del Perú, águila de México, países que hablan, mapas animados, geografía, humor de países, banderas de Latinoamérica, mapa en un minuto
+
+**Comentario fijado:** 🏴‍☠️ Ya robó 6 y ahora quiere PLATA… ¿Qué país la lleva en su nombre? 🤐👇

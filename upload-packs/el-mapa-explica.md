@@ -522,3 +522,20 @@ Regla: cuenta la bandera con su escudo. Humor con cariño para todos los países
 **Palabras clave:** si tu bandera tiene azul, banderas con azul, bandera de México escudo, celeste es azul, bandera de Argentina, Bolivia y el mar, Bolivia vs Chile, banderas de Latinoamérica, banderas animadas, países que hablan, adivina el país, reto de banderas, humor de países, geografía, mapas animados
 
 **Comentario fijado:** ¿Qué isla se salvó? 🌊👀 México ya dijo su nombre. Y dime: ¿el celeste cuenta como azul… sí o no?
+
+---
+
+## Short 35 — ¿Cómo se llama esto? (short-35-es.mp4)
+
+**Título:** ¿Cómo se LLAMA ESTO en tu PAÍS? 🍿 MÉXICO y PERÚ se PELEAN (uno lo dijo rarísimo)
+
+**Descripción:**
+Acaba de nacer y no sabe cómo se llama. México dice palomita, Argentina pochoclo, Chile cabrita y Perú canchita… ¡y con cada nombre se transforma! Perú las comía hace 6.700 años, pero el maíz nació en México hace 9.000. Al final alguien habla detrás del telón. ¿De qué país es esa voz? 👇
+
+Humor con cariño para todos los países.
+
+#palomitas #mapas #mexico #peru #shorts
+
+**Palabras clave:** cómo se dice palomitas en cada país, palomitas de maíz, pochoclo, cabritas, canchita, crispetas, cotufas, canguil, pipoca, pororó, México vs Perú, origen del maíz, palabras diferentes en español, países que hablan, mapas animados, humor de países, geografía
+
+**Comentario fijado:** ¿Cómo se llama 🍿 en TU país? Escribe tu país y tu palabra 👇 Y dime: ¿de quién es, de México 🇲🇽 o de Perú 🇵🇪?

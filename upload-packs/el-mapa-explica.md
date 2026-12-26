@@ -490,3 +490,18 @@ Humor con cariño para todos los países.
 **Palabras clave:** de quién es el español, España vs México, idioma español, países que hablan español, dónde se habla español, cuántos hablan español, palabras del náhuatl, tomate aguacate chocolate, Estados Unidos español, Argentina, mapas animados, humor de países, geografía, adivina el país
 
 **Comentario fijado:** ¿De quién es el español: 🇪🇸 o 🇲🇽? ¿Y quién habló al final? 👀
+
+## Short 33 — ¿Tu bandera tiene verde? (short-33-es.mp4)
+
+**Título:** ¿Tu bandera tiene VERDE? DESAPARECE 🧺 (PERÚ intentó esconderlo)
+
+**Descripción:**
+Metimos las banderas en la lavadora. Si el agua sale verde, el país desaparece. México se queda sin su color, Brasil no cabe y Perú jura que es el detergente… hasta que Chile sale manchado. En Sudamérica se salvan cuatro, pero uno sigue dentro de la lavadora. ¿Quién es? 👇
+
+Regla: cuenta la bandera con su escudo. Humor con cariño para todos los países.
+
+#banderas #mapas #peru #chile #shorts
+
+**Palabras clave:** si tu bandera tiene verde, banderas con verde, bandera de Perú con escudo, bandera de México, Perú vs Chile, pisco, banderas de Sudamérica, banderas de Latinoamérica, banderas animadas, países que hablan, adivina el país, reto de banderas, humor de países, geografía, mapas animados
+
+**Comentario fijado:** ¿Quién sigue dentro de la lavadora? 🧺👀 Y dime: ¿el escudo de Perú cuenta… o es trampa?

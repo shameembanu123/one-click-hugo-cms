@@ -591,3 +591,23 @@ Nota: cuenta la bandera con su escudo. Humor con cariño para todos los países.
 **Etiquetas:** banderas con amarillo, si tu bandera tiene amarillo, pirata roba banderas, bandera de México, bandera de Colombia, bandera de Ecuador, bandera de Perú, bandera de España, bandera de Argentina, escudo del Perú, águila de México, países que hablan, mapas animados, geografía, humor de países, banderas de Latinoamérica, mapa en un minuto
 
 **Comentario fijado:** 🏴‍☠️ Ya robó 6 y ahora quiere PLATA… ¿Qué país la lleva en su nombre? 🤐👇
+
+
+---
+
+## Short 39 — ¿Quién escondió el muñeco? (short-39-es.mp4)
+
+**Título:** ¿Quién escondió el MUÑECO de la rosca? 👑🐫 [casi nadie lo ve]
+
+**Descripción:**
+Cortaron la rosca de Reyes… ¡y el muñeco no está! 🐫 Un camello detective revisa a cuatro sospechosos: México esconde tacos, España ya tiene corona, Argentina dejó zapatos con pasto y Perú abraza un panetón que se mueve solo. 😂 A uno se le ven los piecitos. ¿A quién? 👇
+
+En México, quien encuentra el muñeco invita los tamales el 2 de febrero. En España, la figura te hace rey y el haba paga el roscón.
+
+Humor con cariño para todos los países. ¡Felices Reyes! 👑👑👑
+
+#reyesmagos #roscadereyes #mapas #mexico #shorts
+
+**Etiquetas:** rosca de reyes, muñeco de la rosca, roscón de reyes, reyes magos, día de reyes, 6 de enero, quién paga los tamales, Candelaria, haba del roscón, tradiciones de reyes, México, España, Argentina, Perú, panetón, camello, países que hablan, mapas animados, reto visual, humor de países, mapa en un minuto
+
+**Comentario fijado:** 🐫 ¿A quién se le ven los piecitos? Escribe el número: 1, 2, 3 o 4 👇

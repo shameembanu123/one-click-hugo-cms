@@ -631,3 +631,23 @@ Humor con cariño para todos los países.
 **Etiquetas:** vecinos de España, fronteras de España, cuántos países limitan con España, Gibraltar, Llívia, isla de los Faisanes, Peñón de Vélez de la Gomera, frontera más corta del mundo, España y Marruecos, España y Francia, España y Portugal, México, Perú, tacos, países que hablan, mapas animados, geografía, curiosidades de España, humor de países, mapa en un minuto
 
 **Comentario fijado:** 🚪 Cuatro puertas ya se abrieron… ¿quién vive en la número 5? 🤐👇
+
+
+---
+
+## Short 41 — México contra Perú (short-41-es.mp4)
+
+**Título:** México contra Perú: el que PIERDE queda pelón 💈😱 [¿quién es el árbitro?]
+
+**Descripción:**
+Perú le quitó la máscara a México… ¡y eso no se toca! 🤼 Pirámide contra pirámide, perro contra perro, y el que pierda se queda sin pelo. Pero el árbitro enmascarado tenía otro plan. 😂 ¿Con quién vas: México 🇲🇽 o Perú 🇵🇪? ¿Y quién es el árbitro? 👇
+
+Datos: la Gran Pirámide de Cholula, en México, es la más grande del mundo por volumen (la de Guiza es más alta). La ciudad de Caral, en Perú, tiene casi 5000 años. Los dos países tienen su propio perro sin pelo: el xoloitzcuintle y el perro sin pelo del Perú.
+
+Humor con cariño para los dos países.
+
+#mexico #peru #mapas #luchalibre #shorts
+
+**Etiquetas:** México vs Perú, México contra Perú, lucha libre, máscara contra cabellera, pirámide de Cholula, pirámide más grande del mundo, Caral, ciudad más antigua de América, xoloitzcuintle, perro peruano, perro sin pelo, México, Perú, países que hablan, mapas animados, geografía, curiosidades, humor de países, mapa en un minuto
+
+**Comentario fijado:** 🤼 ¿Con quién vas: México 🇲🇽 o Perú 🇵🇪? ¿Y quién se esconde detrás de la máscara? 🤐👇

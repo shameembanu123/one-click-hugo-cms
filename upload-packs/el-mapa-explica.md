@@ -651,3 +651,23 @@ Humor con cariño para los dos países.
 **Etiquetas:** México vs Perú, México contra Perú, lucha libre, máscara contra cabellera, pirámide de Cholula, pirámide más grande del mundo, Caral, ciudad más antigua de América, xoloitzcuintle, perro peruano, perro sin pelo, México, Perú, países que hablan, mapas animados, geografía, curiosidades, humor de países, mapa en un minuto
 
 **Comentario fijado:** 🤼 ¿Con quién vas: México 🇲🇽 o Perú 🇵🇪? ¿Y quién se esconde detrás de la máscara? 🤐👇
+
+
+---
+
+## Short 42 — La abuela sacó tus fotos de bebé (short-42-es.mp4)
+
+**Título:** La abuela sacó las fotos de BEBÉ de los países 👵📸 [¿quién es el último?]
+
+**Descripción:**
+La abuela abrió el álbum y nadie se salva: el águila de México usaba corona 👑, a Perú lo confundían con España y Chile no tenía rojo. 😂 Falta una foto: un bebé con tres estrellas. ¿Quién es? 👇
+
+Datos: la bandera de México de 1821 llevaba un águila coronada. La bandera de Perú de marzo de 1822 se confundía de lejos con la española y se cambió a finales de mayo del mismo año. La primera bandera de Chile, de 1812, era azul, blanca y amarilla.
+
+Humor con cariño para todos los países.
+
+#mexico #peru #chile #banderas #shorts
+
+**Etiquetas:** banderas antiguas, historia de las banderas, primera bandera de México, águila con corona, bandera del Imperio Mexicano, primera bandera de Perú, bandera de Perú 1822, Patria Vieja, primera bandera de Chile, bandera de España, México, Perú, Chile, España, abuela, fotos de bebé, países que hablan, mapas animados, geografía, humor de países, mapa en un minuto
+
+**Comentario fijado:** 👶 Un bebé con tres estrellas… ¿qué país es? 🤐👇

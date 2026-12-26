@@ -556,3 +556,20 @@ Humor con cariño para todos los países.
 **Palabras clave:** encuentra el país escondido, reto visual, adivina el país, escondidas de países, México, Chile, Brasil, Perú, Cuba, Argentina, mapas animados, países que hablan, humor de países, geografía divertida, Latinoamérica, reto de mapas, qué país es
 
 **Comentario fijado:** ¿En qué segundo lo viste? 👀 Escribe el segundo y qué país es 👇 (sé honesto 😂)
+
+---
+
+## Short 37 — El toro que persigue el rojo (short-37-es.mp4)
+
+**Título:** ¿Tu bandera tiene ROJO? El TORO te PERSIGUE 🐂 (MÉXICO dijo que era salsa)
+
+**Descripción:**
+Si tu bandera tiene rojo, este toro ya va por ti. México jura que es salsa, Perú se disfraza de sábana y España cree que está en su casa. Pero hay un detalle: los toros casi no distinguen el rojo… lo que los atrae es el movimiento. Y todavía queda una bandera con un arcoíris escondido. 🌈 ¿Cuál es?
+
+Nota: cuenta la bandera con su escudo.
+
+#banderas #mapas #geografia #latinoamerica #shorts
+
+**Etiquetas:** banderas con rojo, si tu bandera tiene rojo, tu país desaparece, los toros no ven el rojo, bandera de México, bandera de España, bandera de Perú, bandera de Chile, bandera de El Salvador, mapas animados, geografía, banderas de Latinoamérica, mapa en un minuto
+
+**Comentario fijado:** 🐂 Volaron 6, pero falta 1… ¿Qué otra bandera esconde un arcoíris? 🌈👇

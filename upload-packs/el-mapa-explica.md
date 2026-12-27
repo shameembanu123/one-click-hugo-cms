@@ -712,3 +712,23 @@ Humor con cariño para todos los países.
 **Palabras clave:** Bolivia sin mar, armada boliviana, marina de Bolivia, lago Titicaca, Bolivia vs Chile, Bolivia y Perú, Bolivia Mar Ilo, países sin mar, países sin salida al mar, México, países que hablan, countryballs español, adivina el país, humor de países, mapas animados, geografía
 
 **Comentario fijado:** 🚢 Tiene barcos, no tiene mar… y mucho chocolate. ¿Qué país es? 🍫👇 (la versión con la respuesta de ayer está en el chat)
+
+## Short 45 — ¿Quién vive en tu bandera? (short-45-es.mp4)
+
+**Título:** ¡México, alguien VIVE en tu bandera! 🇲🇽😱 [nunca pagó renta]
+
+**Descripción:**
+Alguien vive escondido en la bandera de México… ¡y se comió su taco! Perú gira la suya y encuentra a alguien en la ducha, Chile jura que vive solo y Paraguay pierde su escudo. Pero en la bandera de Colombia se esconde alguien muy importante. ¿Quién es? 👇
+
+Comenta tu país y reviso tu bandera 🔍
+La respuesta sale mañana en el próximo video. Suscríbete 🔔
+
+Nota: es un juego de colores y formas. Las banderas se parecen, pero los tonos y las proporciones no son idénticos. Usamos la bandera civil de Perú, que no lleva escudo.
+
+Humor con cariño para todos los países.
+
+#mexico #banderas #peru #colombia #shorts
+
+**Palabras clave:** banderas escondidas, banderas parecidas, bandera de México, México e Italia bandera, bandera de Perú, bandera de Chile, bandera de Colombia, bandera de Paraguay, banderas del mundo, adivina el país, países que hablan, countryballs español, humor de países, mapas animados, geografía
+
+**Comentario fijado:** 👀 Alguien vive en la bandera de Colombia… ¿quién es? 👇 Y comenta tu país: reviso tu bandera 🔍 (la versión con la respuesta de ayer está en el chat)

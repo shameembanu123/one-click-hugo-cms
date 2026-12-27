@@ -691,3 +691,24 @@ Humor con cariño y respeto para todos los países y sus himnos.
 **Etiquetas:** himno nacional, himnos nacionales, qué dice tu himno, significado del himno, himno de México, himno del Perú, himno de Chile, himno de Argentina, himno de España sin letra, letra de los himnos, Andes, Bolivia sin mar, águila de México, karaoke, México, Perú, Chile, Argentina, España, países que hablan, mapas animados, geografía, humor de países, mapa en un minuto
 
 **Comentario fijado:** 🎤 Alguien cantó detrás del telón… ¿de qué país es ese himno? 🤐👇
+
+---
+
+## Short 44 — Un barco sin mar (short-44-es.mp4)
+
+**Título:** Bolivia tiene MARINA… ¡pero no tiene MAR! 🚢😱 [otro país hace lo mismo]
+
+**Descripción:**
+Bolivia invita a México a su barco de guerra… pero falta el mar. Perú le corta el lago por la mitad, Chile no suelta ni un granito de arena y al final alguien presta una playita. Y Bolivia no es la única: otro país sin mar también tiene barcos… y mucho chocolate. ¿Quién es? 👇
+
+La respuesta sale mañana en el próximo video. Suscríbete 🔔
+
+Datos: la Armada Boliviana existe desde 1963 y navega en lagos y ríos. El lago Titicaca lo comparten Bolivia y Perú. En 1992, Perú le cedió a Bolivia el uso de una playa en Ilo.
+
+Humor con cariño para todos los países.
+
+#bolivia #peru #chile #mapas #shorts
+
+**Palabras clave:** Bolivia sin mar, armada boliviana, marina de Bolivia, lago Titicaca, Bolivia vs Chile, Bolivia y Perú, Bolivia Mar Ilo, países sin mar, países sin salida al mar, México, países que hablan, countryballs español, adivina el país, humor de países, mapas animados, geografía
+
+**Comentario fijado:** 🚢 Tiene barcos, no tiene mar… y mucho chocolate. ¿Qué país es? 🍫👇 (la versión con la respuesta de ayer está en el chat)

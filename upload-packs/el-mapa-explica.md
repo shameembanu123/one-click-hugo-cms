@@ -671,3 +671,23 @@ Humor con cariño para todos los países.
 **Etiquetas:** banderas antiguas, historia de las banderas, primera bandera de México, águila con corona, bandera del Imperio Mexicano, primera bandera de Perú, bandera de Perú 1822, Patria Vieja, primera bandera de Chile, bandera de España, México, Perú, Chile, España, abuela, fotos de bebé, países que hablan, mapas animados, geografía, humor de países, mapa en un minuto
 
 **Comentario fijado:** 👶 Un bebé con tres estrellas… ¿qué país es? 🤐👇
+
+
+---
+
+## Short 43 — El karaoke maldito de los himnos (short-43-es.mp4)
+
+**Título:** Si tu HIMNO se hiciera realidad 🎤😱 [¿quién cantó al final?]
+
+**Descripción:**
+En este karaoke, lo que pide tu himno… ¡pasa de verdad! 🎤 A México le tiembla la tierra, Perú pone a los Andes a cargar su bandera, el mar baña a Chile y Argentina abre todas las jaulas. 😂 Al final alguien canta detrás del telón. ¿Quién es? 👇
+
+Datos: el coro del himno de México habla de la tierra que tiembla. La estrofa que Perú canta hoy en actos oficiales pide que los Andes sostengan la bandera. El himno de Chile habla del mar que lo baña. El de Argentina repite «libertad» tres veces. Y el himno de España no tiene letra oficial.
+
+Humor con cariño y respeto para todos los países y sus himnos.
+
+#mexico #peru #chile #himnonacional #shorts
+
+**Etiquetas:** himno nacional, himnos nacionales, qué dice tu himno, significado del himno, himno de México, himno del Perú, himno de Chile, himno de Argentina, himno de España sin letra, letra de los himnos, Andes, Bolivia sin mar, águila de México, karaoke, México, Perú, Chile, Argentina, España, países que hablan, mapas animados, geografía, humor de países, mapa en un minuto
+
+**Comentario fijado:** 🎤 Alguien cantó detrás del telón… ¿de qué país es ese himno? 🤐👇

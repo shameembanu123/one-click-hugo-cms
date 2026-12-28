@@ -732,3 +732,25 @@ Humor con cariño para todos los países.
 **Palabras clave:** banderas escondidas, banderas parecidas, bandera de México, México e Italia bandera, bandera de Perú, bandera de Chile, bandera de Colombia, bandera de Paraguay, banderas del mundo, adivina el país, países que hablan, countryballs español, humor de países, mapas animados, geografía
 
 **Comentario fijado:** 👀 Alguien vive en la bandera de Colombia… ¿quién es? 👇 Y comenta tu país: reviso tu bandera 🔍 (la versión con la respuesta de ayer está en el chat)
+
+## Short 46 — El juicio contra México (short-46-es.mp4)
+
+**Título:** ¡México, devuélveme lo mío! 🇲🇽⚖️ [mira su sombrero]
+
+**Descripción:**
+¡México está en juicio! Guatemala quiere su Chiapas, Ecuador su chocolate y Perú sus papas… y todo estaba escondido en el sombrero. Pero México también pregunta: ¿quién me quitó la mitad a mí? ¿Culpable o inocente? Tú eres el jurado 👇
+
+Falta un testigo secreto: dice que México le debe unos pasteles. ¿Quién es?
+La respuesta sale mañana en el próximo video. Suscríbete 🔔
+
+Datos: Chiapas se unió a México en 1824 tras una votación que Guatemala discutió por años. El uso más antiguo conocido del cacao (unos 5300 años) se encontró en Ecuador. En 1848 México cedió cerca del 55 % de su territorio y Estados Unidos pagó 15 millones de dólares; aquí se cuenta también Texas.
+
+Silueta de Chiapas: svg-maps (CC BY 4.0).
+
+Humor con cariño para todos los países.
+
+#mexico #guatemala #peru #ecuador #shorts
+
+**Palabras clave:** juicio a México, México culpable o inocente, Chiapas Guatemala o México, origen del chocolate Ecuador, papas de Perú, México perdió la mitad de su territorio, México y Estados Unidos 1848, historia de México, países que hablan, countryballs español, humor de países, mapas animados, geografía, adivina el país, Latinoamérica
+
+**Comentario fijado:** ⚖️ Jurado: ¿México es CULPABLE o INOCENTE? 👇 Y el testigo de los pasteles… ¿quién es? (la versión con la respuesta de ayer está en el chat)

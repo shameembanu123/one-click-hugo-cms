@@ -1,0 +1,3 @@
+cd "$(dirname "$0")"
+for s in picture faceoff rival; do rm -rf fr/$s; n=$(python3 -c "import json;print(round(json.load(open('shots_$s.json'))['dur']*30))"); for a in $(seq 0 90 $((n-1))); do b=$((a+90)); [ $b -gt $n ] && b=$n; echo "$s fr/$s 30 $a $b"; done; done | xargs -P 4 -L 1 node frames.js
+for s in picture faceoff rival; do ffmpeg -v error -y -framerate 30 -i fr/$s/%05d.jpg -i mix_$s.wav -vf "scale=in_color_matrix=bt601:in_range=full:out_color_matrix=bt709:out_range=tv,format=yuv420p" -c:v libx264 -preset medium -crf 18 -profile:v high -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:a aac -b:a 256k -movflags +faststart -shortest out/$s.mp4; done; ls -la out

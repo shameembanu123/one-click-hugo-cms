@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:BC;font-weight:700;src:url(barlow-condensed-latin-700-normal.woff2)}@font-face{font-family:BC;font-weight:800;src:url(barlow-condensed-latin-800-normal.woff2)}@font-face{font-family:MB;src:url(mb.woff2)}body{margin:0;background:#000}</style><canvas id=c width=1080 height=1920></canvas>
+<script src=words.js></script><script src=geo.js></script><script src=rig.js></script><script src=scenes.js></script><script src=actors.js></script><script src=kit.js></script><script src=help.js></script><script src=short.js></script><script>
+c=document.getElementById('c').getContext('2d');finish();
+window.ready=(async()=>{await Promise.all(['700 30px BC','800 30px BC','30px MB'].map(f=>document.fonts.load(f)));await new Promise(r=>{const i=new Image();i.onload=()=>{IM.logo=i;r()};i.onerror=r;i.src='logo.png'})})();
+</script>

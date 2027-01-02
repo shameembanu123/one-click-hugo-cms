@@ -1,37 +1,31 @@
-# The Cruel One: poori episode ka script
+# The Cruel One: episode script (version 2)
 
 **Kahani:** Zalim (T-25), Ranthambore, India. Sachchi kahani.  
 **Awaaz:** ElevenLabs "Daniel", sample wali settings. Jungle ki awaazein, music nahi.  
-**Length:** 1,330 alfaaz, takreeban 10 minute (sample mein Daniel ki naapi hui raftaar se; asal waqt awaaz banne par pata chalega).  
+**Length:** 1,272 alfaaz, takreeban 9:43 (sample mein Daniel ki naapi hui raftaar se; asal waqt awaaz banne par pata chalega)  
 **Look:** sample jaisa, cartoon + asli footage ka mix. Logo upar right mein.
 
-Kaise padhein: `>` wali lines Daniel bolega. 🎬 = screen par kya dikhega. 🔤 = screen par likha hua text.
+Kaise padhein: `>` wali lines Daniel bolega. 🎬 = screen par kya dikhega. 🔤 = screen par likha hua text. 🪝 = rehook, yaani woh line jo agla hissa dekhne par majboor kare.
 
----
+## Version 1 se kya badla
 
-## Hook: 4 options
+- **Hook** ab chhota hai aur do sawaal kholta hai: cub bachegi ya nahi, aur Zalim dushman ke bachchon ka kya karega.
+- **Hook ke baad background khatam.** Kahani seedha us raat se shuru hoti hai. Zalim ka taaruf tab aata hai jab uske pairon ke nishaan cubs ke saath milte hain, yaani jab dekhne wala dara hua hai.
+- **Har section ek naye sawaal par khatam hota hai** (🪝).
+- **"Kyun?" ab poori episode mein chalta hai**, ek board par. Har jawab sahi lagta hai, phir toot jaata hai.
+- **Ek naya asli waqia:** camera ne ek bade male ka panja cubs ki bakri chheente hue pakra tha. Is se shak dobara jaagta hai.
 
-### ⭐ Hook 1: "Peeche kya hai" (yahi chuna hai)
+## Board: "WHY DID HE STAY?"
 
-Seedha khatre ke beech se shuru. Pehle 5 second mein cub ki jaan khatre mein, takreeban 12 second par Zalim ki entry, aur takkar ka nateeja chhupa rehta hai. Woh 5:24 par khulta hai, isliye dekhne wale ke paas rukne ki wajah hai. Neeche poora script isi se shuru hota hai.
+Screen ke kone mein chhota board, har section mein thora badalta hai. Dekhne wale ko lagta hai ke jawab qareeb aa raha hai.
 
-### Hook 2: "Tasveer"
-
-"Look at this picture. One cub in front. One cub behind. And between them, a huge male tiger. The people who knew him first thought he had come to hunt them. His name means the cruel one. So why are they just... going for a walk?"
-
-*Achha hai, magar action nahi hai. Is se ek alag Short ban sakta hai.*
-
-### Hook 3: "Raat ki awaaz"
-
-"All night long, a tigress was calling in pain. At sunrise, the guards walked down into the valley and found her dead. Somewhere out there were her two cubs. Three months old. And the next tiger to find them... was a male."
-
-*Bohot emotional, magar asli sawaal der se aata hai.*
-
-### Hook 4: "Dushman ke bachche"
-
-"She tried to attack his cub. A year later, she was gone. And her own three cubs were left alone... on his land."
-
-*Sab se chhota aur tez, magar episode ka sab se bada mod pehle hi khol deta hai. Is ko teaser Short ke liye rakhein.*
+| Jawab | Kab aata hai | Kya hota hai |
+|---|---|---|
+| Hunting them? | Section 2 | ✗ kat jaata hai |
+| Free food? | Section 3 | ✗ kat jaata hai |
+| Their father? | Section 4 | ✓ lagta hai, Section 5 mein **?** ban jaata hai |
+| Thinks they're his? | Section 6 | ? |
+| Males do this? | Section 6 | ? |
 
 ---
 
@@ -41,302 +35,343 @@ Seedha khatre ke beech se shuru. Pehle 5 second mein cub ki jaan khatre mein, ta
 
 > This cub has no idea what is behind her.
 
-🎬 Cartoon. Bina One (aadhi bari cub, ek saal se upar) ghaas mein aaram se chal rahi hai. Dheere zoom. Peeche ghaas hilti hai.
+🎬 Pehla frame hi khatra: cub saamne, aaram se. Uske peeche ghaas mein do aankhein. Koi logo intro nahi, koi fade nahi.
 
 > A tigress. Low in the grass. Ready to charge.
 
-🎬 Cut: Sundari jhuki hui, kandhe neeche, aankhein cub par. Ghaas ke peeche se shot.
+🎬 Cut: Sundari ka jhuka hua kandha, panja mitti mein dhansta hai.
 
-> And her mother can't help. She died a year ago.
+> Her mother is dead. Nobody is coming.
 
-🎬 Cub ka close-up. Ek second ke liye maa ki dhundhli parchhai, phir ghayab.
+🎬 Cub ka close-up. Awaazein dheemi.
 
-> Then a big male steps out.
+> Then the grass opens... and it gets worse.
 
-🎬 Ghaas do hisson mein hat-ti hai. Pehle sirf bada panja, phir poora chehra.
+🎬 Ghaas hat-ti hai. Pehle sirf bada panja.
 
-> For a cub, that can be even worse.
+> A huge male. And males can kill cubs.
 
-🎬 Cub chhoti, male bohot bada, dono ek frame mein.
+🎬 Poora Zalim. Cub uske saamne chhoti si.
 
-> His name is Zalim. It means... the cruel one.
+> His name is Zalim. It means the cruel one.
 
 🔤 **ZALIM** (peela, chhota triangle) · "the cruel one"
 
-> But he doesn't go for the cub. He walks straight at the tigress.
+> But he walks right past her. Straight at the tigress.
 
-🎬 Zalim cub ke paas se guzar jata hai. Camera saath chalta hai. Dono tiger aamne saamne. **Yahin kaat do, nateeja mat dikhao.**
+🎬 Dono aamne saamne. **Yahin kaat do. Nateeja mat dikhao.**
 
-> So why would a tiger like this protect a cub? And why, one year later, did it seem to happen again... with cubs that may not even have been his?
+> One year later, that tigress is gone. And her own three cubs are alone... on his land.
 
-🎬 Black. Teen chhote cubs ki parchhai ek ek kar ke jalti hai.
-🔤 Title: **THE CRUEL ONE**
+🎬 Black. Teen chhoti parchhaiyan ek ek kar ke jalti hain. Un ke peeche Zalim ki badi parchhai.
 
----
+> 🪝 So what does the cruel one do?
 
-### 1. Zalim kaun tha (0:43)
-
-> This is Ranthambore, a dry forest in north-west India. In 2011, about forty tigers lived here. Each one had a number. His was T-25.
-
-🎬 Map: India → Rajasthan → Ranthambore. Phir asli footage: jungle ka raasta, purana qila.
-🔤 RANTHAMBORE, INDIA · 2011 · about 40 tigers
-
-> He had a mark on his side that looked like a dollar sign, so people called him the Dollar Male.
-
-🎬 Cartoon: dhaariyon par zoom, $ ka nishaan chamakta hai.
-
-> Before that, they thought he was a female. They only had one picture of him. And nobody was going to walk over and check.
-
-🎬 File ka panna: "T-25 · FEMALE". Phir FEMALE kat kar MALE. Ek guard do qadam aage, phir teen qadam peeche.
-
-> Then he grew up. He chased jeeps. He chased motorbikes. He growled at people until they turned round and left. He tried to take land from other tigers, even his own brother.
-
-🎬 Tez cuts, har jumle par ek: jeep, motorbike, log wapas, map par uska ilaaka phailta hai.
-🔤 T-24 · brother (laal)
-
-> So when the tigers were given real names, this one was easy. Zalim. The cruel one.
-
-> Nobody's first choice for a babysitter.
-
-🎬 Zalim camera ko ghoorta hai. Ek second khamoshi.
+🔤 Title, sirf 1.5 second: **THE CRUEL ONE**
 
 ---
 
-### 2. Woh raat (1:38)
+### 1. Woh raat (0:38)
 
-> In the corner of the park there is a rocky valley called Kachida. A tigress lived there. T-5. In late 2010, she had two cubs. Both girls.
+> Go back one year. It's the middle of the night in Ranthambore, a tiger park in north-west India. The guards can hear a tigress calling. She's in pain. And she doesn't stop. All night long.
 
-🎬 Map par valley. Cartoon: T-5 aur do chhote cubs, subah ki roshni.
+🎬 Raat, chowki ki khidki mein lalten. Awaaz door se. 2 second ka map, bas.
+🔤 RANTHAMBORE, INDIA · 8 FEBRUARY 2011
+
+> At sunrise, they walk down into the valley. She's lying on the rocks. Dead.
+
+🎬 Guards peeche se. Woh ruk jaate hain, topi utaar lete hain. Laash nahi dikhani.
+
+> They called her T-5. And she had two cubs. Both girls. About three months old.
+
 🔤 T-5 · mother (safed)
 
-> In February 2011, she got sick. One night, the guards heard her calling, in pain. She called all night.
+> Now they're gone.
 
-🎬 Raat. Chowki ki khidki mein ek lalten. Door se awaaz. Tigress ko mat dikhao, sirf awaaz.
-🔤 8 FEBRUARY 2011
+🎬 Khaali jagah. Do chhote nishaan, phir kuch nahi.
 
-> At first light, they walked down into the valley. They found her on the rocks. She was dead.
+> More than fifty people search. They even play a recording of a tigress calling her cubs. Nothing. It isn't their mother's voice.
 
-🎬 Guards peeche se, suraj nikalta hua. Laash nahi dikhani: sirf guards ruk jaate hain aur topi utaar lete hain.
-🔤 9 FEBRUARY 2011
+🎬 Loudspeaker jungle mein. Andhere mein do jodi aankhein jhapakti hain, log nahi dekhte.
 
-> Her cubs were about three months old. And they were gone.
-
-> A tigress looks after her cubs for about two years. She feeds them, guards them, and teaches them to hunt. These two had lost all of that in one night.
-
-🎬 Teen nishaan: FOOD, GUARD, TEACHER. Ek ek kar ke bujhte hain.
-
-> More than fifty people went looking. They even played a recording of a tigress calling her cubs. Nobody came out. It wasn't their mother's voice.
-
-🎬 Loudspeaker jungle mein. Andhere mein do jodi aankhein jhapakti hain.
-
-> A few days later, they finally turned up. Alive.
+> Then, a few days later, two small faces. Alive.
 
 🎬 Do chhote sar pathar ke peeche se.
-🔤 BINA-1 · BINA-2
 
-> The first plan was to catch them. So people put out meat, and set cages. The cubs ate the meat, and stayed well away from the cages. Cubs one, humans nil.
+> So people put out meat, and set cages. The cubs eat the meat. They don't go near the cages. Cubs one, humans nil.
 
-🔤 Scoreboard: CUBS 1 · HUMANS 0
+🔤 CUBS 1 · HUMANS 0
 
-> So the park decided to leave them wild. The guards put out food and water, and hidden cameras watched.
+> The park decides to leave them wild. The guards can give them food. They can give them water. But they can't stop a leopard. And they can't stop another tiger.
 
-> But two small cubs, in a forest with leopards and other tigers, needed one more thing. Protection. And nobody could give them that.
+🎬 Checklist: FOOD ✓ WATER ✓ PROTECTION ✗
 
-🎬 Checklist: FOOD ✓ WATER ✓ PROTECTION ✗. Teesre par ruk jao.
+> For that, you need a parent.
+
+> 🪝 And then, one day, somebody finds footprints.
+
+🎬 Guard jhukta hai. Uska chehra badalta hai. Zameen mat dikhao.
 
 ---
 
-### 3. Pairon ke nishaan (3:14)
+### 2. Pairon ke nishaan (1:52)
 
-> Then one day, on the Kachida road, the guards found tracks. Small paws. And right there with them, big ones. A male.
+> Small paws, on a dirt road. And right there with them... big ones. A male.
 
-🎬 Mitti par chhote nishaan, phir un ke barabar bohot bada panja.
+🎬 Chhote nishaan, camera aage barhta hai, phir bohot bada panja.
 
-> That looked like bad news. A male tiger may kill cubs that aren't his. In one park in Nepal, that was a major reason cubs died.
+> This is what everyone was afraid of. In one park in Nepal, males killing cubs was a major reason cubs died.
 
 🎬 Map: Chitwan, Nepal. Cubs ki parchhaiyan, kuch bujh jaati hain. Khoon nahi.
 
-> Balendu Singh, an honorary warden here, said that at first, they thought he had come to hunt them.
+> So they check the hidden cameras. And there he is. They match the stripes, because no two tigers have the same ones. It's T-25.
 
-> So they checked the cameras.
-
-🎬 Camera trap ki click. Kaala screen. Flash.
-
-> In the picture, a cub is walking in front. Then a huge male. And behind him... the second cub. Three tigers, out for a walk.
-
-🎬 Camera trap ki tasveer (cartoon, black and white). Ek ek kar ke teenon par zoom.
-
-> Every tiger's stripes are different, so they checked his. It was Zalim.
-
-🎬 Do tasveerein saath saath, dhaariyan match hoti hain.
+🎬 Flash. Tasveer **sirf beech se** dikhao: akela Zalim. Dono kinaare kaale.
 🔤 MATCH · T-25
 
-> The cubs had been vanishing for weeks at a time, then coming back healthy. Now there was a possible reason why.
+> Of all the tigers in this forest... it had to be him.
 
-🔤 14 March ya 5 May 2011: reports differ (chhota text, bola nahi jayega)
+> T-25 chased jeeps. He chased motorbikes. He growled at people until they turned round and left. He pushed into other tigers' land, even his own brother's.
+
+🎬 Har jumle par ek cut: jeep, motorbike, log wapas, map par ilaaka phailta hai.
+
+> For a while, people thought he was a female. They only had one photo. And nobody wanted to walk over and check.
+
+🎬 File ka panna: FEMALE kat kar MALE. Guard do qadam aage, teen qadam peeche.
+
+> So when the tigers got real names, his was easy. Zalim.
+
+> One warden, Balendu Singh, said they thought he had come to hunt the cubs.
+
+🔤 Board: HUNTING THEM?
+
+> But look at the whole picture.
+
+🎬 Kaale kinaare dheere khulte hain.
+
+> There's a cub in front of him. And behind him... there's the other one.
+
+🎬 Poori tasveer: cub, Zalim, cub. 1.5 second khamoshi.
+
+> He isn't hunting them. They're going for a walk.
+
+🔤 HUNTING THEM? ✗
+
+> Nothing like it had ever been reported here. And for a moment, it looks beautiful.
+
+> 🪝 Until a camera catches what's happening to their food.
 
 ---
 
-### 4. Sab se ajeeb family (4:10)
+### 3. Muft ka khana? (3:22)
 
-> So everyone watched. Zalim made kills and let the cubs eat. One forester said he would growl to call them over.
+> The guards have been leaving goats for the cubs. And one day, a huge male paw comes into the picture, and takes the goat in one swipe.
 
-🎬 Zalim peeche hat kar baithta hai, cubs khaate hain (ghaas ke peeche, khoon nahi).
+🎬 Camera trap style. Khaali frame, bakri, phir panja. Bakri ghayab. Khoon nahi.
 
-> When he walked his land, they walked with him. When he marked a tree, they watched him do it.
+> So that's the answer. He's here for the free food.
+
+🔤 FREE FOOD?
+
+> Except then a ranger sees him kill a buffalo. And he leaves it for the cubs.
+
+🎬 Zalim peeche hat kar baithta hai. Do chhote sar ghaas se nikalte hain.
+🔤 FREE FOOD? ✗
+
+> One forester says he growls, to call them over to eat. When he walks his land, they walk with him. When he marks a tree, they watch.
 
 🎬 Teen tiger qatar mein. Asli footage: jungle ke raaste par tiger.
 🔤 FILE FOOTAGE · NOT ZALIM
 
-> The sisters were called Bina One and Bina Two. Bina One followed him like a shadow. She played with him and slept near him. Bina Two kept her distance. If you have a sister, you know.
+> The sisters are called Bina One and Bina Two. Bina One follows him like a shadow. She even sleeps near him. Bina Two keeps her distance. If you have a sister, you know.
 
-🎬 Split screen: Bina One Zalim se chipki hui, Bina Two door pathar par, peeth kiye hue.
+🎬 Split screen: ek chipki hui, doosri door, peeth kiye hue.
+🔤 BINA-1 · BINA-2
 
-> But he wasn't doing this alone. The guards were still feeding the cubs. First with dead goats, then with live ones, so they could learn to hunt. They were terrible at it. Sometimes the goat attacked them.
+> They still need the guards. They're learning to hunt on live goats, and they're terrible at it. Sometimes the goat attacks them.
 
-🎬 Cartoon comedy: bakri do qadam aage, do tiger cubs bhaagte hain.
+🎬 Bakri do qadam aage, do tiger bhaagte hain.
 🔤 GOAT 1 · TIGERS 0
 
-> The sisters even found their own house. A gap between two rocks, so narrow that only a cub could fit, with a flat stone out front where they chased each other.
+> They even find their own house. A gap between two rocks, so narrow that only a cub can fit. It's perfect, except for the neighbours. Two leopards visit the same spot. Nobody knows how that went.
 
-🎬 Gufa ka cutaway, ghar jaisa.
+🎬 Gufa ka cutaway. Do leopard andar jhaankte hain. Cut to black.
 
-> It was perfect, except for the neighbours. The cameras showed two leopards visiting the same spot. Nobody knows how that went.
+> So far, it's been easy for Zalim. Walk around. Share lunch.
 
-🎬 Do leopard andar jhaankte hain. Cut to black. Ek chhoti si awaaz.
+> 🪝 But something much bigger than a leopard wants this valley. And this time, he has to choose.
+
+🎬 Map par laal ilaaka valley ki taraf barhta hai.
 
 ---
 
-### 5. Takkar (hook ka jawab) (5:24)
+### 4. Takkar (hook ka pehla jawab) (4:54)
 
-> Which brings us back to this.
+> It's early 2012. The sun is going down. Zalim and Bina One are resting near a waterhole. She gets up, and wanders off.
 
-🎬 Hook ka pehla shot, bilkul wahi frame.
+🔤 EARLY 2012
 
-> It's early 2012. The sun is going down. Zalim and Bina One are resting near a waterhole. She's more than a year old now, but still no match for a grown tigress. She gets up, and wanders off.
+> And she has no idea what is behind her.
 
-🔤 EARLY 2012 · dusk
+🎬 **Hook ka bilkul wahi pehla frame.**
 
-> Nearby is Sundari. T-17. Her name means beautiful. She used to be Zalim's mate. And lately, she wants this valley.
+> Sundari. Her name means beautiful. She used to be Zalim's mate. Now she wants his valley.
 
-🎬 Map par laal ilaaka valley ki taraf barhta hai.
 🔤 SUNDARI · T-17 (laal)
 
-> She sees the cub. She drops her shoulders. All around, the deer start calling. That's the alarm.
+> She drops her shoulders. The deer start calling. That's the alarm.
 
-🎬 Cuts tez hote jaate hain: aankh, kandha, hiran ka sar uthta hai, cub ab bhi bekhabar.
+🎬 Cuts tez: aankh, kandha, hiran ka sar, cub bekhabar.
+
+> Bina One is more than a year old now. Against a grown tigress, that won't save her.
 
 > And Zalim walks out of the grass.
 
-> He goes right up to Sundari, until they are face to face. For about ten seconds, neither of them moves.
+> He goes right up to Sundari. Face to face. For about ten seconds, neither of them moves.
 
-🎬 **3 second poori khamoshi.** Sirf saansein. Screen par ginti nahi, music nahi.
+🎬 **3 second poori khamoshi.** Sirf saansein.
 
-> Then she roars. And she backs down.
+> She roars.
 
-🎬 Sundari ki dahaad, phir qadam peeche.
+🎬 Poori screen par dahaad. Is episode ki sab se oonchi awaaz.
 
-> Zalim turns around, goes back to the cub, and they walk away together.
+> And she backs down.
 
-> People were there, filming it. Until that evening, you could say he just put up with the cubs. Now he had stepped in front of one.
+> He turns around, goes back to the cub, and they walk away together. People were there, filming it.
 
-🎬 Dono suraj ki taraf jaate hue, peeche se.
+🎬 Dono suraj ki taraf, peeche se.
+
+> So, mystery solved. He's their father. He was the only male seen around their mother before they were born. His droppings were even sent for a DNA test. We looked for the result, and couldn't find it. But it makes sense. A father, protecting his girls.
+
+🔤 THEIR FATHER? ✓
+
+> 🪝 It's a good answer. It lasts about a year.
+
+🎬 Board par ✓ dheere se kaampta hai.
 
 ---
 
-### 6. Dobara (6:34)
+### 5. Dushman ke bachche (hook ka doosra jawab) (6:18)
 
-> By January 2013, the sisters were about two. Sundari had pushed them to the edge of the park, close to people. So they were moved to another reserve, Sariska, about a hundred miles away.
+> January 2013. The sisters are about two years old. Sundari has pushed them to the edge of the park, close to people. So they're moved to another reserve, about a hundred miles away. And Zalim's valley is empty.
 
-🎬 Map: Ranthambore → Sariska, peeli line. Truck cartoon.
-🔤 JANUARY 2013
+🎬 Map, peeli line. Khaali gufa, patte girte hain.
 
-> Zalim's valley was quiet. For about three months.
+> About three months later, Sundari disappears. More than a hundred guards search for her. They never find her.
 
-🎬 Khaali gufa. Patte girte hain. Zalim akela.
-
-> Then Sundari disappeared. More than a hundred guards searched, and never found her. She had left three cubs behind. About ten months old. In Zalim's part of the forest.
-
-🎬 Torchein jungle mein. Phir teen cubs, hook wali parchhaiyan, ab saaf.
+🎬 Torchein jungle mein. Ek ek kar ke bujhti hain.
 🔤 SPRING 2013
 
-> This was the tigress who went after Bina One. That same winter, she and Zalim had been seen fighting. And reports say the father of her cubs was another male, T-28.
+> And she's left three cubs. Ten months old. In Zalim's part of the forest.
 
-🎬 Tally: "attacked Bina One" ✗ · "fought Zalim" ✗ · "another male's cubs" ✗
+🎬 Hook wali teen parchhaiyan, ab saaf.
 
-> If he was ever going to earn his name, this was the moment.
+> Now look at it from his side. Their mother went after Bina One. That winter, she was seen fighting Zalim himself. And reports say their father is another male.
 
-🎬 Zalim teen cubs ko dekhta hai. Hook jaisa hi tanaav. Ek second ruko.
+🎬 Tally, ek ek kar ke: ATTACKED BINA-1 · FOUGHT ZALIM · ANOTHER MALE'S CUBS
 
-> The weeks went by, and the cubs were still alive.
+> These are not his girls. And these are exactly the cubs a male might kill.
 
-> He didn't walk with them like he did with the sisters. But the people watching believed he was keeping them safe. And one forest worker said he saw Zalim sitting with the little female, her two brothers not far away.
+🔤 THEIR FATHER? **?**
 
-🎬 Shaam. Zalim baitha hai. Thori door chhoti female. Dheere zoom out, do bhai bhi dikhte hain.
+> If he's ever going to earn his name, it's now.
 
-> All three of them made it past their second birthday.
+🎬 Zalim cubs ko dekhta hai. **2 second khamoshi.**
+
+> Days go by. Then weeks. The cubs are still alive.
+
+> He doesn't walk with them, like he did with the sisters. But the people watching believe he's keeping them safe. And one forest worker said he saw Zalim, just sitting. With him was the little female. Her two brothers weren't far away.
+
+🎬 Shaam. Zalim baitha hai, paas chhoti female. Dheere zoom out, do bhai dikhte hain. Is shot ko 5 second saans lene do.
+
+> All three of them lived past their second birthday.
 
 🔤 3 / 3
 
+> 🪝 So "he's their father" isn't enough any more. Then what was it?
+
 ---
 
-### 7. Kyun? (7:53)
+### 6. To phir kyun? (7:49)
 
-> So why did he do it?
+> There's a less sweet answer. Zalim had mated with Sundari too. So maybe he thought her cubs were his. And the sisters were two young females on his land. One guide thought he was just protecting his own future.
 
-> Maybe he was the sisters' father. He was the only male seen around T-5 before they were born. His droppings were sent for a DNA test. We looked for the result, and couldn't find it. And he had mated with Sundari too, so maybe he thought her cubs were his.
+🔤 THINKS THEY'RE HIS? · **?**
 
-🔤 1 · FATHER?
-🎬 Lab ka lifafa, andar khaali.
+> Or maybe we've been wrong about male tigers.
 
-> The second answer is less sweet. The sisters were two young females on his land. One guide thought he was just protecting his own future.
-
-🔤 2 · TERRITORY?
-
-> Or maybe male tigers do this more often than we think, and nobody had a camera on the right tree.
-
-🔤 3 · NOT SO RARE?
-
-> In 2021, in another Indian park, Panna, a tigress died and left four cubs. Their father started visiting. He shared his kills, and the cubs were seen playing with him.
+> In 2021, in another Indian park, a tigress died and left four cubs. And their father started visiting. He shared his kills. The cubs were seen playing with him.
 
 🎬 Map: Panna. Cartoon: male aur chaar cubs.
-🔤 PANNA · 2021 · P-243
+🔤 PANNA · 2021 · MALES DO THIS? **?**
 
-> Nobody can tell you what was in Zalim's head. We only know what he did.
+> So how many times has this happened, with no camera on the right tree?
+
+> Nobody can tell you. And nobody can ask Zalim.
+
+🎬 Board dheere zoom out. Teen sawaal khule reh jaate hain.
+
+> 🪝 But the best part of this story is something he never saw.
 
 ---
 
-### 8. Anjaam (8:59)
+### 7. Anjaam (8:39)
 
-> On January 20th, 2020, Zalim was found dead. He was around fourteen. Officials suspected a fight with a younger male, T-66.
+> January 20th, 2020. Zalim is found dead. He's around fourteen. Officials suspect a fight with a younger male.
 
-🎬 Khaali raasta, uske pairon ke nishaan khatam ho jaate hain. Laash nahi.
-🔤 20 JANUARY 2020
+🎬 Khaali raasta, pairon ke nishaan khatam ho jaate hain. Laash nahi.
 
-> But in Sariska, one of the sisters had cubs of her own. In 2019 she lost three of them, probably to a male tiger. That's how everyone thought her own story would end.
+> Now remember where the sisters went. It's called Sariska. And in 2005, it had no tigers left. Not one. Mostly because of poaching.
 
-🔤 ST-10 (once Bina)
+🔤 SARISKA · 2005 · **0**
 
-> Others lived. And then they had cubs too.
+> One of the sisters had cubs there. In 2019, she lost three of them, probably to a male tiger. That's how everyone thought her own story would end.
 
-🎬 Family tree: ST-10 → ST-11 → ST-17 → teen naye cubs. Peeli line barhti hai.
+🎬 Teen parchhaiyan bujhti hain. Section 2 wale Nepal shot jaisa.
 
-> In 2005, Sariska had no tigers left, mostly because of poaching. By December 2026, it had fifty-seven.
+> But she had others. And they had cubs too. And by December 2026, Sariska had fifty-seven tigers.
 
-🔤 2005: 0 → DEC 2026: 57 (ginti oopar jaati hai)
+🎬 Family tree: ST-10 → ST-11 → ST-17. Ginti 0 se 57.
 
-> Zalim didn't do all of that. It took guards, and trackers, and a lot of goats.
+> That wasn't all Zalim. It took guards, and trackers, and a lot of goats.
 
-> But in March 2026, a tigress there was caught on camera with three new cubs. Her grandmother was one of the two girls from that valley.
+🎬 Bakri camera ko dekhti hai.
 
-🎬 Camera trap flash, section 3 jaisa hi frame: teen chhote cubs, qatar mein.
+> But in March 2026, a hidden camera there took a picture. A tigress, with three new cubs. Her grandmother was one of the two girls from that valley.
+
+🎬 Flash. Section 2 jaisa hi frame, kaale kinaare dheere khulte hain: teen naye cubs.
 
 > They named him the cruel one. I guess nobody told the cubs.
 
-🎬 Aakhri shot: 2011 wali tasveer. Cub, Zalim, cub. Dheere fade.
+🎬 Aakhri shot: 2011 wali tasveer. Cub, Zalim, cub.
 🔤 (bola nahi jayega) Why do you think he stayed?
 
 ---
+
+## Rehook ka naqsha
+
+| Waqt | Rehook | Jawab kahan |
+|---|---|---|
+| 0:38 | So what does the cruel one do? | Section 5 |
+| 1:52 | And then, one day, somebody finds footprints. | Section 2 |
+| 3:22 | Until a camera catches what's happening to their food. | Section 3 |
+| 4:54 | But something much bigger than a leopard wants this valley. And this time, he has to choose. | Section 4 |
+| 6:18 | It's a good answer. It lasts about a year. | Section 5 |
+| 7:49 | So "he's their father" isn't enough any more. Then what was it? | Section 6 (khula sawaal) |
+| 8:39 | But the best part of this story is something he never saw. | Section 7 |
+
+## Edit mein AVD ke liye
+
+- Har 2 se 3 second par nayi tasveer. Sirf chaar jagah ruko: poori tasveer khulna, 10 second wali takkar, Zalim ka faisla, aur chhoti female ke saath baithna.
+- Title card 1.5 second se lamba nahi. Beech mein "subscribe" nahi.
+- Hook ka pehla frame Section 4 mein bilkul wahi ho, taaki log foran pehchaanein.
+- Video aakhri line par khatam. "Thanks for watching" nahi.
+
+## Doosre do hooks (Shorts ke liye)
+
+**Tasveer:** "Look at this picture. One cub in front. One cub behind. And between them, a huge male tiger. The people who knew him first thought he had come to hunt them. So why are they just... going for a walk?"
+
+**Raat ki awaaz:** "All night long, a tigress was calling in pain. At sunrise, the guards found her dead. Somewhere out there were her two cubs. And the next tiger to find them... was a male."
 
 ## Script likhte waqt jo baatein dhyan se rakhi gayin
 
@@ -344,6 +379,7 @@ Seedha khatre ke beech se shuru. Pehle 5 second mein cub ki jaan khatre mein, ta
 - **Baap hona sabit nahi.** DNA test bheja gaya tha, nateeja kahin nahi mila. Isliye "maybe".
 - **Sundari ke cubs:** Tiger Watch ke mutabiq Zalim ne un ko "umbrella of security" di. Saath baithne wali baat sirf ek forest worker ki gawahi hai, isliye "one forest worker said".
 - **Sundari ke saath kya hua, koi nahi jaanta.** Hum Zalim par ilzaam nahi lagate.
+- **Panja kis ka tha:** source sirf "large male paw" kehta hai, isliye script bhi "a huge male paw" kehti hai, Zalim ka naam nahi leti.
 - **Umar:** reports 14 se 15 saal kehti hain, isliye "around fourteen".
 - **Tasveer ki tareekh:** do gawah, do tareekhein (14 March aur 5 May). Screen par dono likhi hain.
 - **ST-10 pehle Bina-1 thi ya Bina-2**, is par sources saaf nahi. Isliye sirf "one of them".
@@ -354,7 +390,7 @@ Seedha khatre ke beech se shuru. Pehle 5 second mein cub ki jaan khatre mein, ta
 | Baat | Source |
 |---|---|
 | Maa ki raat, pairon ke nishaan, camera ki tasveer, gufa, leopards, bakriyan, Sundari ke 3 cubs | Tiger Watch, "Destiny's Cubs" (tigerwatch.net) aur Saevus, January 2015 |
-| Naam, $ nishaan, female samajhna, motorbikes, "hunt karne aaya hai", takkar, Bina One/Two ka mizaaj, guide ki theory | Open Magazine, 16 July 2012 |
+| Naam, $ nishaan, female samajhna, motorbikes, "hunt karne aaya hai", bakri chheenta panja, bhains cubs ke liye chhodna, takkar, Bina One/Two ka mizaaj, guide ki theory | Open Magazine, 16 July 2012 |
 | 50+ log, recording, cages, 14 March, 10 second aamne saamne, DNA test | Navin Raheja, Millennium Post, 4 January 2016 |
 | 40 tigers, guards ka khana dena | PTI / Deccan Herald, 12 June 2011 |
 | 5 May, maut, T-66 | Deccan Herald, 21 January 2020 |

@@ -1,0 +1,2 @@
+const{chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files']}),p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>console.log(m.text()));
+for(const a of process.argv.slice(2)){const[pg,q,out]=a.split('|');await p.goto('file://'+__dirname+'/'+pg+'?'+q);await p.evaluate(()=>window.ready);const d=await p.evaluate(()=>document.getElementById('c').toDataURL('image/png'));fs.writeFileSync(out,Buffer.from(d.slice(22),'base64'))}await b.close()})()

@@ -1,0 +1,2 @@
+window.PH={};const NOTE='FILE FOOTAGE · NOT ZALIM',MD='VIDEO: MYTHO DIGITAL / PEXELS',BV='VIDEO: BHARATH KUMAR VENKATESH / PEXELS';
+window.VID={track:{credit:BV,k0:1.75,k1:2.05,x0:.66,x1:.66,y0:.38,y1:.40},track2:{credit:BV,k0:2.3,k1:2.6,x0:.655,x1:.655,y0:.42,y1:.45,label:['ANOTHER TIGER',960,170,'#ff6a55',28.0]},stare:{credit:MD,k0:1.02,k1:1.12},tired:{credit:MD,k0:1.02,k1:1.08},grass:{credit:MD,k0:1.08,k1:1.18,x0:.6,x1:.7},eyes:{credit:MD,k0:1.02,k1:1.14,y0:.3,y1:.35}};

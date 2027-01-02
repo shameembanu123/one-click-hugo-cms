@@ -1,0 +1,2 @@
+ffmpeg -v error -y -framerate 30 -i fr/%05d.jpg -i mix.wav -vf "scale=in_color_matrix=bt601:in_range=full:out_color_matrix=bt709:out_range=tv,format=yuv420p" -c:v libx264 -preset medium -crf 19 -profile:v high -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:a aac -b:a 256k -movflags +faststart -shortest out.mp4
+ls -la out.mp4; ffprobe -v error -show_entries format=duration,bit_rate:stream=codec_name,width,height,r_frame_rate -of default=nw=1 out.mp4
